@@ -1,0 +1,22 @@
+location_id,name,city,state,latitude,longitude,location_type
+LOC_VAR_001,Cantt Railway Station Road,Varanasi,Uttar Pradesh,25.3283,82.9739,TRANSIT_HUB
+LOC_VAR_002,Godowlia Market Crossing,Varanasi,Uttar Pradesh,25.308,83.006,COMMERCIAL
+LOC_VAR_003,Sigra Commercial Complex,Varanasi,Uttar Pradesh,25.312,82.985,COMMERCIAL
+LOC_VAR_004,Lanka BHU Gate Area,Varanasi,Uttar Pradesh,25.281,82.998,RESIDENTIAL
+LOC_VAR_005,Shivpur Industrial Corridor,Varanasi,Uttar Pradesh,25.362,82.951,COMMERCIAL
+LOC_VAR_006,Sarnath Archaeological Ring,Varanasi,Uttar Pradesh,25.381,83.022,TRANSIT_HUB
+LOC_VAR_007,Rohania Bypass Junction,Varanasi,Uttar Pradesh,25.265,82.912,TRANSIT_HUB
+LOC_VAR_008,Chowk Old City Alleys,Varanasi,Uttar Pradesh,25.311,83.011,CRIME_SCENE
+LOC_GUR_009,Cyber City Phase II,Gurugram,Haryana,28.49,77.09,COMMERCIAL
+LOC_GUR_010,Udyog Vihar Phase IV,Gurugram,Haryana,28.503,77.082,COMMERCIAL
+LOC_GUR_011,Golf Course Road Sector 54,Gurugram,Haryana,28.435,77.108,RESIDENTIAL
+LOC_GUR_012,Sohna Road Badshahpur Kiosk,Gurugram,Haryana,28.398,77.042,ATM_KIOSK
+LOC_GUR_013,Sector 29 Commercial Hub,Gurugram,Haryana,28.468,77.062,COMMERCIAL
+LOC_GUR_014,MG Road Metro Station,Gurugram,Haryana,28.48,77.08,TRANSIT_HUB
+LOC_GUR_015,Manesar Industrial Sector 8,Gurugram,Haryana,28.355,76.925,SAFEHOUSE
+LOC_LUC_016,Hazratganj Commercial Market,Lucknow,Uttar Pradesh,26.852,80.946,COMMERCIAL
+LOC_LUC_017,Transport Nagar Logistics Hub,Lucknow,Uttar Pradesh,26.782,80.893,SAFEHOUSE
+LOC_LUC_018,Alambagh Bus Station,Lucknow,Uttar Pradesh,26.815,80.902,TRANSIT_HUB
+LOC_LUC_019,Gomti Nagar Vibhuti Khand,Lucknow,Uttar Pradesh,26.868,81.002,COMMERCIAL
+LOC_LUC_020,Charbagh Railway Station Area,Lucknow,Uttar Pradesh,26.831,80.921,TRANSIT_HUB
+LOC_LUC_021,Indira Nagar Sector 14,Lucknow,Uttar Pradesh,26.885,80.985,RESIDENTIAL

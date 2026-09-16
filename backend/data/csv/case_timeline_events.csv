@@ -1,0 +1,19 @@
+event_id,case_id,timestamp,event_order,event_title,description,actor_entity,target_entity
+EVT_VNS12_01,FIR-2024-VNS-0012,2024-10-12T23:20:00,1,Vehicle Reconnaissance,Black Bajaj Pulsar UP65AB1234 spotted on traffic CCTV circling Cantt roundabout.,UP65AB1234,LOC_VAR_001
+EVT_VNS12_02,FIR-2024-VNS-0012,2024-10-12T23:45:00,2,Armed Interception,Complainant intercepted at gunpoint using country-made pistol; gold ornaments confiscated.,PER_001_VIKRAM,Rakesh Pandey
+EVT_VNS12_03,FIR-2024-VNS-0012,2024-10-12T23:51:00,3,Digital Extortion Transfer,"Forced instant UPI transfer of Rs 25,000 executed to quickcash99@okhdfcbank.",Rakesh Pandey,quickcash99@okhdfcbank
+EVT_VNS12_04,FIR-2024-VNS-0012,2024-10-12T23:54:00,4,Coordinating Escape Call,Pillion rider made 42-second call from +919811122334 to downstream cell tower.,+919811122334,Tower_VNS_Cantt
+EVT_GGM451_01,CYBER-2024-GGM-0451,2024-10-15T11:20:00,1,Spoofed Fraud Call Initiated,Inbound VoIP call from +919811122334 delivering recorded IVR warning of parcel seizure.,+919811122334,Ananya Sen
+EVT_GGM451_02,CYBER-2024-GGM-0451,2024-10-15T11:35:00,2,Fake Warrant Transmitted,Fraudulent document bearing forged CBI/Customs stamps transmitted over WhatsApp.,+919811122334,Ananya Sen
+EVT_GGM451_03,CYBER-2024-GGM-0451,2024-10-15T12:05:00,3,Victim Transfer Execution,"Complainant transferred Rs 1,50,000 through NetBanking UPI to quickcash99@okhdfcbank (UTR: UTR84729104).",Ananya Sen,quickcash99@okhdfcbank
+EVT_GGM451_04,CYBER-2024-GGM-0451,2024-10-15T12:22:00,4,Mule Siphoning,"Rs 80,000 instantly routed from quickcash99@okhdfcbank to secondary mule Sunil Kumar.",quickcash99@okhdfcbank,PER_002_SUNIL
+EVT_GGM451_05,CYBER-2024-GGM-0451,2024-10-15T12:45:00,5,ATM Cash Withdrawal,"Rs 50,000 cash withdrawn from ATM kiosk near Sohna Road, Gurugram.",PER_002_SUNIL,ATM_Sohna_Road
+EVT_VNS198_01,CYBER-2024-VNS-0198,2024-10-18T16:15:00,1,Smishing Blast Delivered,Deceptive electricity power cut notice received by victim via bulk SMS spoofing.,SMS_HEADER,Meena Agrawal
+EVT_VNS198_02,CYBER-2024-VNS-0198,2024-10-18T16:30:00,2,Victim Connects to Fake Helpline,Victim dialed +919811122334; imposter coached victim on instant reconciliation.,Meena Agrawal,+919811122334
+EVT_VNS198_03,CYBER-2024-VNS-0198,2024-10-18T16:42:00,3,Phishing UPI Surcharge Transfer,"Rs 25,000 transferred via PhonePe to quickcash99@okhdfcbank.",Meena Agrawal,quickcash99@okhdfcbank
+EVT_LKO310_01,FIR-2024-LKO-0310,2024-10-21T18:00:00,1,Prior Casing Surveillance,Witness observed black motorcycle idling near warehouse rear gate during evening shift change.,UP65AB1234,LOC_LUC_017
+EVT_LKO310_02,FIR-2024-LKO-0310,2024-10-22T01:15:00,2,Depot Vault Breach,Night guard held at gunpoint with country-made pistol; vault cash cleared.,PER_001_VIKRAM,Transport_Nagar_Vault
+EVT_LKO310_03,FIR-2024-LKO-0310,2024-10-22T01:42:00,3,Toll Gate Getaway,Fastag/CCTV camera recorded motorcycle UP65AB1234 fleeing southwards.,UP65AB1234,Toll_Transport_Nagar
+EVT_VNS87_01,FIR-2024-VNS-0087,2024-10-26T21:45:00,1,Courier Shadowing,Jewelry runner shadowed from Thatheri Bazaar by two men wearing dark windcheaters.,PER_001_VIKRAM,Jewelry_Courier
+EVT_VNS87_02,FIR-2024-VNS-0087,2024-10-26T22:10:00,2,Armed Satchel Robbery,"Country-made pistol fired; Rs 1,80,000 satchel looted in Godowlia crossing.",PER_001_VIKRAM,LOC_VAR_002
+EVT_VNS87_03,FIR-2024-VNS-0087,2024-10-26T22:50:00,3,Syndicate Kickback Transfer,"Kickback settlement of Rs 50,000 debited from mule ledger to quickcash99@okhdfcbank.",PER_002_SUNIL,quickcash99@okhdfcbank

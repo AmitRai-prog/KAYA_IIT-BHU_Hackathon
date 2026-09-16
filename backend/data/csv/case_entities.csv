@@ -1,0 +1,151 @@
+case_id,entity_type,entity_id,role_in_case,mention_context,confidence
+FIR-2024-VNS-0012,Person,PER_001_VIKRAM,PERSON_OF_INTEREST,Local intelligence flags syndicate operative Vikram Sharma.,0.88
+FIR-2024-VNS-0012,Phone,+919811122334,SURVEILLANCE_IDENTIFIED,Pillion suspect observed making an agitated call on phone +919811122334.,0.95
+FIR-2024-VNS-0012,UPI,quickcash99@okhdfcbank,FRAUDULENT_RECEIVER,"Forced extortion payment of Rs 25,000 transferred to quickcash99@okhdfcbank.",0.99
+FIR-2024-VNS-0012,Vehicle,UP65AB1234,GETAWAY_VEHICLE,Eyewitness recorded getaway motorcycle registration as UP65AB1234.,0.92
+FIR-2024-VNS-0012,Location,LOC_VAR_001,CRIME_SCENE,Intercepted on Cantt Railway Station Road near flyover pillar.,1.0
+CYBER-2024-GGM-0451,Phone,+919811122334,CALLER_PHONE,Caller operating phone +919811122334 falsely represented himself as Customs Narcotics Officer.,0.98
+CYBER-2024-GGM-0451,UPI,quickcash99@okhdfcbank,FRAUDULENT_RECEIVER,"Victim pressured into transferring INR 1,50,000 to UPI VPA quickcash99@okhdfcbank.",0.99
+CYBER-2024-GGM-0451,Location,LOC_GUR_009,CRIME_SCENE,"Victim reported incident from residence in Cyber City Phase II, Gurugram.",1.0
+CYBER-2024-VNS-0198,Phone,+919811122334,CALLER_PHONE,SMS instructed consumer to contact Electricity Officer at helpline +919811122334.,0.98
+CYBER-2024-VNS-0198,UPI,quickcash99@okhdfcbank,FRAUDULENT_RECEIVER,"Instructed to send verification fee of Rs 25,000 immediately via UPI to quickcash99@okhdfcbank.",0.99
+CYBER-2024-VNS-0198,Location,LOC_VAR_003,CRIME_SCENE,Incident reported at business premises in Sigra Commercial Complex.,1.0
+FIR-2024-LKO-0310,Person,PER_001_VIKRAM,PERSON_OF_INTEREST,Watchman heard one operative addressing the leader by the moniker 'Vicky Sharma'.,0.85
+FIR-2024-LKO-0310,Vehicle,UP65AB1234,GETAWAY_VEHICLE,CCTV at toll gate captured getaway motorcycle with registration plate UP65AB1234.,0.94
+FIR-2024-LKO-0310,Location,LOC_LUC_017,CRIME_SCENE,"Break-in executed at Transport Nagar Logistics Hub, Lucknow.",1.0
+FIR-2024-VNS-0087,Person,PER_001_VIKRAM,PERSON_OF_INTEREST,Bystander noted gang organized by operative V. K. Sharma (alias 'Vicky Bhai').,0.89
+FIR-2024-VNS-0087,UPI,quickcash99@okhdfcbank,FRAUDULENT_RECEIVER,"Associate mobile revealed kickback transfer of Rs 50,000 sent directly to quickcash99@okhdfcbank.",0.99
+FIR-2024-VNS-0087,Location,LOC_VAR_002,CRIME_SCENE,Ambush executed near Chowk alleyway entering Godowlia Market.,1.0
+FIR-2024-GUR-0101,Person,PER_057,PERSON_OF_INTEREST,Mentioned in statement as Ranveer Yadav.,0.85
+FIR-2024-LUC-0102,Person,PER_088,WITNESS,Mentioned in statement as Isaac Borra.,0.85
+FIR-2024-LUC-0102,Vehicle,UP32EF9214,WITNESS_VEHICLE,Vehicle UP32EF9214 seen nearby.,0.78
+FIR-2024-LUC-0103,Person,PER_103,COMPLAINANT,Mentioned in statement as Radha Pai.,0.85
+FIR-2024-LUC-0103,Vehicle,UP32GH8354,WITNESS_VEHICLE,Vehicle UP32GH8354 seen nearby.,0.78
+FIR-2024-VAR-0104,Person,PER_097,COMPLAINANT,Mentioned in statement as Ryan Sharma.,0.85
+FIR-2024-LUC-0105,Person,PER_064,WITNESS,Mentioned in statement as Alka Sha.,0.85
+FIR-2024-GUR-0106,Person,PER_039,PERSON_OF_INTEREST,Mentioned in statement as Isaac Patil.,0.85
+FIR-2024-GUR-0106,Vehicle,UP65CD4232,WITNESS_VEHICLE,Vehicle UP65CD4232 seen nearby.,0.78
+FIR-2024-GUR-0107,Person,PER_017,WITNESS,Mentioned in statement as Vedant Mann.,0.85
+FIR-2024-VAR-0108,Person,PER_019,COMPLAINANT,Mentioned in statement as Janya Gaba.,0.85
+FIR-2024-VAR-0108,Vehicle,UP65EF1341,WITNESS_VEHICLE,Vehicle UP65EF1341 seen nearby.,0.78
+FIR-2024-VAR-0109,Person,PER_005,WITNESS,Mentioned in statement as Isaac Bakshi.,0.85
+FIR-2024-VAR-0109,Vehicle,UP32GH7299,WITNESS_VEHICLE,Vehicle UP32GH7299 seen nearby.,0.78
+FIR-2024-GUR-0110,Person,PER_050,WITNESS,Mentioned in statement as Ekavir Varkey.,0.85
+FIR-2024-GUR-0110,Vehicle,HR26AB5640,WITNESS_VEHICLE,Vehicle HR26AB5640 seen nearby.,0.78
+FIR-2024-LUC-0111,Person,PER_013,COMPLAINANT,Mentioned in statement as Gunbir Parmer.,0.85
+FIR-2024-LUC-0111,Vehicle,UP32BC2234,WITNESS_VEHICLE,Vehicle UP32BC2234 seen nearby.,0.78
+FIR-2024-VAR-0112,Person,PER_039,WITNESS,Mentioned in statement as Isaac Patil.,0.85
+FIR-2024-GUR-0113,Person,PER_074,WITNESS,Mentioned in statement as Meghana Deep.,0.85
+FIR-2024-GUR-0113,Vehicle,UP65EF1341,WITNESS_VEHICLE,Vehicle UP65EF1341 seen nearby.,0.78
+FIR-2024-GUR-0114,Person,PER_040,COMPLAINANT,Mentioned in statement as Dalbir Khosla.,0.85
+FIR-2024-GUR-0114,Vehicle,UP32GH1672,WITNESS_VEHICLE,Vehicle UP32GH1672 seen nearby.,0.78
+FIR-2024-LUC-0115,Person,PER_082,PERSON_OF_INTEREST,Mentioned in statement as Anita Manda.,0.85
+FIR-2024-GUR-0116,Person,PER_076,WITNESS,Mentioned in statement as Harish Borah.,0.85
+FIR-2024-LUC-0117,Person,PER_090,PERSON_OF_INTEREST,Mentioned in statement as Benjamin Morar.,0.85
+FIR-2024-LUC-0117,Vehicle,HR26GH2288,WITNESS_VEHICLE,Vehicle HR26GH2288 seen nearby.,0.78
+FIR-2024-LUC-0118,Person,PER_064,COMPLAINANT,Mentioned in statement as Alka Sha.,0.85
+FIR-2024-VAR-0119,Person,PER_021,PERSON_OF_INTEREST,Mentioned in statement as Yash Gade.,0.85
+FIR-2024-VAR-0120,Person,PER_037,PERSON_OF_INTEREST,Mentioned in statement as Michael Prakash.,0.85
+FIR-2024-GUR-0121,Person,PER_110,COMPLAINANT,Mentioned in statement as Joshua Handa.,0.85
+FIR-2024-GUR-0121,Vehicle,HR26JK7947,WITNESS_VEHICLE,Vehicle HR26JK7947 seen nearby.,0.78
+FIR-2024-LUC-0122,Person,PER_043,COMPLAINANT,Mentioned in statement as Alka Wable.,0.85
+FIR-2024-VAR-0123,Person,PER_045,WITNESS,Mentioned in statement as Mohini Prakash.,0.85
+FIR-2024-VAR-0123,Vehicle,UP65EF2275,WITNESS_VEHICLE,Vehicle UP65EF2275 seen nearby.,0.78
+FIR-2024-GUR-0124,Person,PER_070,WITNESS,Mentioned in statement as Ekansh Keer.,0.85
+FIR-2024-GUR-0125,Person,PER_041,COMPLAINANT,Mentioned in statement as Frederick Sunder.,0.85
+FIR-2024-GUR-0126,Person,PER_110,PERSON_OF_INTEREST,Mentioned in statement as Joshua Handa.,0.85
+FIR-2024-VAR-0127,Person,PER_107,PERSON_OF_INTEREST,Mentioned in statement as Raagini Boase.,0.85
+FIR-2024-LUC-0128,Person,PER_065,WITNESS,Mentioned in statement as Vidhi Dubey.,0.85
+FIR-2024-LUC-0128,Vehicle,HR26JK7947,WITNESS_VEHICLE,Vehicle HR26JK7947 seen nearby.,0.78
+FIR-2024-VAR-0129,Person,PER_023,COMPLAINANT,Mentioned in statement as Veer Balay.,0.85
+FIR-2024-VAR-0129,Vehicle,UP65EF2695,WITNESS_VEHICLE,Vehicle UP65EF2695 seen nearby.,0.78
+FIR-2024-LUC-0130,Person,PER_095,PERSON_OF_INTEREST,Mentioned in statement as Yuvraj Loke.,0.85
+FIR-2024-LUC-0130,Vehicle,UP65CD4460,WITNESS_VEHICLE,Vehicle UP65CD4460 seen nearby.,0.78
+FIR-2024-GUR-0131,Person,PER_083,COMPLAINANT,Mentioned in statement as Hemal Jani.,0.85
+FIR-2024-GUR-0132,Person,PER_078,PERSON_OF_INTEREST,Mentioned in statement as Ekapad Konda.,0.85
+FIR-2024-GUR-0132,Vehicle,UP65EF2695,WITNESS_VEHICLE,Vehicle UP65EF2695 seen nearby.,0.78
+FIR-2024-GUR-0133,Person,PER_076,COMPLAINANT,Mentioned in statement as Harish Borah.,0.85
+FIR-2024-GUR-0133,Vehicle,HR26JK7843,WITNESS_VEHICLE,Vehicle HR26JK7843 seen nearby.,0.78
+FIR-2024-LUC-0134,Person,PER_075,WITNESS,Mentioned in statement as Diya Bora.,0.85
+FIR-2024-GUR-0135,Person,PER_058,COMPLAINANT,Mentioned in statement as Pahal Goswami.,0.85
+FIR-2024-GUR-0136,Person,PER_118,PERSON_OF_INTEREST,Mentioned in statement as Yash Soman.,0.85
+FIR-2024-VAR-0137,Person,PER_110,PERSON_OF_INTEREST,Mentioned in statement as Joshua Handa.,0.85
+FIR-2024-VAR-0137,Vehicle,UP32BC4871,WITNESS_VEHICLE,Vehicle UP32BC4871 seen nearby.,0.78
+FIR-2024-GUR-0138,Person,PER_038,WITNESS,Mentioned in statement as Aadi Naik.,0.85
+FIR-2024-VAR-0139,Person,PER_063,WITNESS,Mentioned in statement as Nitesh Raghavan.,0.85
+FIR-2024-LUC-0140,Person,PER_078,COMPLAINANT,Mentioned in statement as Ekapad Konda.,0.85
+FIR-2024-LUC-0140,Vehicle,UP65EF8245,WITNESS_VEHICLE,Vehicle UP65EF8245 seen nearby.,0.78
+FIR-2024-LUC-0141,Person,PER_091,PERSON_OF_INTEREST,Mentioned in statement as Ishita Kade.,0.85
+FIR-2024-LUC-0141,Vehicle,UP65GH8538,WITNESS_VEHICLE,Vehicle UP65GH8538 seen nearby.,0.78
+FIR-2024-GUR-0142,Person,PER_041,COMPLAINANT,Mentioned in statement as Frederick Sunder.,0.85
+FIR-2024-LUC-0143,Person,PER_072,PERSON_OF_INTEREST,Mentioned in statement as Oni Virk.,0.85
+FIR-2024-VAR-0144,Person,PER_009,WITNESS,Mentioned in statement as Rushil Saini.,0.85
+FIR-2024-VAR-0145,Person,PER_101,COMPLAINANT,Mentioned in statement as Garima Bala.,0.85
+FIR-2024-GUR-0146,Person,PER_085,WITNESS,Mentioned in statement as Pallavi Malhotra.,0.85
+FIR-2024-VAR-0147,Person,PER_114,WITNESS,Mentioned in statement as Tanay Vaidya.,0.85
+CYBER-2024-LUC-0501,Phone,+919863238057,CALLER_PHONE,Call from +919863238057,0.95
+CYBER-2024-LUC-0501,UPI,bhavya71610@okhdfcbank,FRAUDULENT_RECEIVER,Transfer to bhavya71610@okhdfcbank,0.98
+CYBER-2024-GUR-0502,Phone,+919890267122,CALLER_PHONE,Call from +919890267122,0.95
+CYBER-2024-GUR-0502,UPI,rkhare885@ybl,FRAUDULENT_RECEIVER,Transfer to rkhare885@ybl,0.98
+CYBER-2024-GUR-0503,Phone,+919831361812,CALLER_PHONE,Call from +919831361812,0.95
+CYBER-2024-GUR-0503,UPI,wkohli543@axisbank,FRAUDULENT_RECEIVER,Transfer to wkohli543@axisbank,0.98
+CYBER-2024-LUC-0504,Phone,+919881922443,CALLER_PHONE,Call from +919881922443,0.95
+CYBER-2024-LUC-0504,UPI,harish71171@paytm,FRAUDULENT_RECEIVER,Transfer to harish71171@paytm,0.98
+CYBER-2024-GUR-0505,Phone,+919888777447,CALLER_PHONE,Call from +919888777447,0.95
+CYBER-2024-GUR-0505,UPI,janiamar875@sbi,FRAUDULENT_RECEIVER,Transfer to janiamar875@sbi,0.98
+CYBER-2024-GUR-0506,Phone,+919883871890,CALLER_PHONE,Call from +919883871890,0.95
+CYBER-2024-GUR-0506,UPI,ryanbahr122@ybl,FRAUDULENT_RECEIVER,Transfer to ryanbahr122@ybl,0.98
+CYBER-2024-GUR-0507,Phone,+919890267122,CALLER_PHONE,Call from +919890267122,0.95
+CYBER-2024-GUR-0507,UPI,vbuch620@icici,FRAUDULENT_RECEIVER,Transfer to vbuch620@icici,0.98
+CYBER-2024-GUR-0508,Phone,+919841514326,CALLER_PHONE,Call from +919841514326,0.95
+CYBER-2024-GUR-0508,UPI,dugaraar955@axisbank,FRAUDULENT_RECEIVER,Transfer to dugaraar955@axisbank,0.98
+CYBER-2024-LUC-0509,Phone,+919882398083,CALLER_PHONE,Call from +919882398083,0.95
+CYBER-2024-LUC-0509,UPI,anitanay386@axisbank,FRAUDULENT_RECEIVER,Transfer to anitanay386@axisbank,0.98
+CYBER-2024-VAR-0510,Phone,+919836738452,CALLER_PHONE,Call from +919836738452,0.95
+CYBER-2024-VAR-0510,UPI,reddygir36@icici,FRAUDULENT_RECEIVER,Transfer to reddygir36@icici,0.98
+CYBER-2024-LUC-0511,Phone,+919818770247,CALLER_PHONE,Call from +919818770247,0.95
+CYBER-2024-LUC-0511,UPI,krishjai640@sbi,FRAUDULENT_RECEIVER,Transfer to krishjai640@sbi,0.98
+CYBER-2024-VAR-0512,Phone,+919836738452,CALLER_PHONE,Call from +919836738452,0.95
+CYBER-2024-VAR-0512,UPI,ushah768@ybl,FRAUDULENT_RECEIVER,Transfer to ushah768@ybl,0.98
+CYBER-2024-GUR-0513,Phone,+919883871890,CALLER_PHONE,Call from +919883871890,0.95
+CYBER-2024-GUR-0513,UPI,jonathan676@axisbank,FRAUDULENT_RECEIVER,Transfer to jonathan676@axisbank,0.98
+CYBER-2024-GUR-0514,Phone,+919831361812,CALLER_PHONE,Call from +919831361812,0.95
+CYBER-2024-GUR-0514,UPI,baldevik281@ybl,FRAUDULENT_RECEIVER,Transfer to baldevik281@ybl,0.98
+CYBER-2024-LUC-0515,Phone,+919882017516,CALLER_PHONE,Call from +919882017516,0.95
+CYBER-2024-LUC-0515,UPI,vbuch620@icici,FRAUDULENT_RECEIVER,Transfer to vbuch620@icici,0.98
+CYBER-2024-LUC-0516,Phone,+919837888820,CALLER_PHONE,Call from +919837888820,0.95
+CYBER-2024-LUC-0516,UPI,krishjai640@sbi,FRAUDULENT_RECEIVER,Transfer to krishjai640@sbi,0.98
+CYBER-2024-VAR-0517,Phone,+919869549527,CALLER_PHONE,Call from +919869549527,0.95
+CYBER-2024-VAR-0517,UPI,bhavya71610@okhdfcbank,FRAUDULENT_RECEIVER,Transfer to bhavya71610@okhdfcbank,0.98
+CYBER-2024-LUC-0518,Phone,+919817275149,CALLER_PHONE,Call from +919817275149,0.95
+CYBER-2024-LUC-0518,UPI,aarna54877@sbi,FRAUDULENT_RECEIVER,Transfer to aarna54877@sbi,0.98
+CYBER-2024-GUR-0519,Phone,+919868802946,CALLER_PHONE,Call from +919868802946,0.95
+CYBER-2024-GUR-0519,UPI,dubewish859@axisbank,FRAUDULENT_RECEIVER,Transfer to dubewish859@axisbank,0.98
+CYBER-2024-VAR-0520,Phone,+919896268397,CALLER_PHONE,Call from +919896268397,0.95
+CYBER-2024-VAR-0520,UPI,zayan31571@icici,FRAUDULENT_RECEIVER,Transfer to zayan31571@icici,0.98
+CYBER-2024-GUR-0521,Phone,+919888990506,CALLER_PHONE,Call from +919888990506,0.95
+CYBER-2024-GUR-0521,UPI,shagaura877@ybl,FRAUDULENT_RECEIVER,Transfer to shagaura877@ybl,0.98
+CYBER-2024-GUR-0522,Phone,+919844917589,CALLER_PHONE,Call from +919844917589,0.95
+CYBER-2024-GUR-0522,UPI,dugaraar955@axisbank,FRAUDULENT_RECEIVER,Transfer to dugaraar955@axisbank,0.98
+CYBER-2024-GUR-0523,Phone,+919816086345,CALLER_PHONE,Call from +919816086345,0.95
+CYBER-2024-GUR-0523,UPI,edubey342@axisbank,FRAUDULENT_RECEIVER,Transfer to edubey342@axisbank,0.98
+CYBER-2024-GUR-0524,Phone,+919862343121,CALLER_PHONE,Call from +919862343121,0.95
+CYBER-2024-GUR-0524,UPI,baldevik281@ybl,FRAUDULENT_RECEIVER,Transfer to baldevik281@ybl,0.98
+CYBER-2024-GUR-0525,Phone,+919821490777,CALLER_PHONE,Call from +919821490777,0.95
+CYBER-2024-GUR-0525,UPI,guhazarn597@paytm,FRAUDULENT_RECEIVER,Transfer to guhazarn597@paytm,0.98
+CYBER-2024-GUR-0526,Phone,+919894216001,CALLER_PHONE,Call from +919894216001,0.95
+CYBER-2024-GUR-0526,UPI,pallauda143@ybl,FRAUDULENT_RECEIVER,Transfer to pallauda143@ybl,0.98
+CYBER-2024-VAR-0527,Phone,+919882017516,CALLER_PHONE,Call from +919882017516,0.95
+CYBER-2024-VAR-0527,UPI,dubewish859@axisbank,FRAUDULENT_RECEIVER,Transfer to dubewish859@axisbank,0.98
+CYBER-2024-VAR-0528,Phone,+919854099326,CALLER_PHONE,Call from +919854099326,0.95
+CYBER-2024-VAR-0528,UPI,saanvi9843@paytm,FRAUDULENT_RECEIVER,Transfer to saanvi9843@paytm,0.98
+CYBER-2024-GUR-0529,Phone,+919825898299,CALLER_PHONE,Call from +919825898299,0.95
+CYBER-2024-GUR-0529,UPI,frederic120@axisbank,FRAUDULENT_RECEIVER,Transfer to frederic120@axisbank,0.98
+CYBER-2024-GUR-0530,Phone,+919880591959,CALLER_PHONE,Call from +919880591959,0.95
+CYBER-2024-GUR-0530,UPI,mhalder953@paytm,FRAUDULENT_RECEIVER,Transfer to mhalder953@paytm,0.98
+CYBER-2024-VAR-0531,Phone,+919895756900,CALLER_PHONE,Call from +919895756900,0.95
+CYBER-2024-VAR-0531,UPI,rkhare885@ybl,FRAUDULENT_RECEIVER,Transfer to rkhare885@ybl,0.98
+CYBER-2024-VAR-0532,Phone,+919852704903,CALLER_PHONE,Call from +919852704903,0.95
+CYBER-2024-VAR-0532,UPI,edubey342@axisbank,FRAUDULENT_RECEIVER,Transfer to edubey342@axisbank,0.98
+CYBER-2024-GUR-0533,Phone,+919898930456,CALLER_PHONE,Call from +919898930456,0.95
+CYBER-2024-GUR-0533,UPI,pandeych664@axisbank,FRAUDULENT_RECEIVER,Transfer to pandeych664@axisbank,0.98
