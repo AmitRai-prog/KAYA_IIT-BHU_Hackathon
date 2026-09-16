@@ -1,0 +1,3236 @@
+[
+  {
+    "entity_id": "ENT_PER_1bdd5b5b92",
+    "canonical_name": "Victim",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "CYBER-2024-GGM-0451",
+      "CYBER-2024-LUC-0501",
+      "CYBER-2024-LUC-0504",
+      "CYBER-2024-LUC-0509",
+      "CYBER-2024-LUC-0511",
+      "CYBER-2024-LUC-0515",
+      "CYBER-2024-LUC-0516",
+      "CYBER-2024-LUC-0518",
+      "CYBER-2024-VAR-0510",
+      "CYBER-2024-VAR-0512",
+      "CYBER-2024-VAR-0517",
+      "CYBER-2024-VAR-0520",
+      "CYBER-2024-VAR-0527",
+      "CYBER-2024-VAR-0528",
+      "CYBER-2024-VAR-0531",
+      "CYBER-2024-VAR-0532",
+      "CYBER-2024-VNS-0198"
+    ],
+    "raw_name_variants": [
+      "Victim"
+    ],
+    "occurrence_count": 17
+  },
+  {
+    "entity_id": "ENT_PER_4a5a410c1a",
+    "canonical_name": "OTP Stealer",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0502",
+      "CYBER-2024-GUR-0507",
+      "CYBER-2024-GUR-0513",
+      "CYBER-2024-LUC-0504",
+      "CYBER-2024-LUC-0515",
+      "CYBER-2024-VAR-0512",
+      "CYBER-2024-VAR-0517",
+      "CYBER-2024-VAR-0520",
+      "CYBER-2024-VAR-0528",
+      "CYBER-2024-VAR-0532"
+    ],
+    "raw_name_variants": [
+      "OTP Stealer"
+    ],
+    "occurrence_count": 10
+  },
+  {
+    "entity_id": "ENT_PER_929d1bfbcf",
+    "canonical_name": "Mule Accounts",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0503",
+      "CYBER-2024-GUR-0505",
+      "CYBER-2024-GUR-0519",
+      "CYBER-2024-GUR-0524",
+      "CYBER-2024-GUR-0526",
+      "CYBER-2024-LUC-0511",
+      "CYBER-2024-LUC-0518",
+      "CYBER-2024-VAR-0527",
+      "CYBER-2024-VAR-0531"
+    ],
+    "raw_name_variants": [
+      "Mule Accounts"
+    ],
+    "occurrence_count": 9
+  },
+  {
+    "entity_id": "ENT_PER_1f21f804fa",
+    "canonical_name": "False Pretenses",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-GUR-0110",
+      "FIR-2024-GUR-0121",
+      "FIR-2024-GUR-0135",
+      "FIR-2024-GUR-0146",
+      "FIR-2024-LUC-0143",
+      "FIR-2024-VAR-0147"
+    ],
+    "raw_name_variants": [
+      "False Pretenses"
+    ],
+    "occurrence_count": 6
+  },
+  {
+    "entity_id": "ENT_PER_7480bfca42",
+    "canonical_name": "Vikram Sharma",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-LKO-0310",
+      "FIR-2024-VNS-0012",
+      "FIR-2024-VNS-0087"
+    ],
+    "raw_name_variants": [
+      "V. K. Sharma",
+      "Vicky",
+      "Vicky Bhai",
+      "Vicky Sharma",
+      "Vikram Sharma"
+    ],
+    "occurrence_count": 3
+  },
+  {
+    "entity_id": "ENT_PER_80a3a54096",
+    "canonical_name": "Joshua Handa",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-GUR-0121",
+      "FIR-2024-GUR-0126",
+      "FIR-2024-VAR-0137"
+    ],
+    "raw_name_variants": [
+      "Joshua Handa"
+    ],
+    "occurrence_count": 3
+  },
+  {
+    "entity_id": "ENT_PER_86d2105173",
+    "canonical_name": "Complainant Shri Rakesh Pandey",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "CYBER-2024-VNS-0198",
+      "FIR-2024-VNS-0012"
+    ],
+    "raw_name_variants": [
+      "Complainant Shri Rakesh Pandey",
+      "Complainant Smt"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_PER_43daea02fb",
+    "canonical_name": "Alka Sha",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-LUC-0105",
+      "FIR-2024-LUC-0118"
+    ],
+    "raw_name_variants": [
+      "Alka Sha"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_PER_a68a5ca33e",
+    "canonical_name": "Isaac Patil",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-GUR-0106",
+      "FIR-2024-VAR-0112"
+    ],
+    "raw_name_variants": [
+      "Isaac Patil"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_PER_0cdf9dfa89",
+    "canonical_name": "Harish Borah",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-GUR-0116",
+      "FIR-2024-GUR-0133"
+    ],
+    "raw_name_variants": [
+      "Harish Borah"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_PER_556ac11119",
+    "canonical_name": "Frederick Sunder",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-GUR-0125",
+      "FIR-2024-GUR-0142"
+    ],
+    "raw_name_variants": [
+      "Frederick Sunder"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_PER_be69005c02",
+    "canonical_name": "Ekapad Konda",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-GUR-0132",
+      "FIR-2024-LUC-0140"
+    ],
+    "raw_name_variants": [
+      "Ekapad Konda"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_PER_cf2f05b272",
+    "canonical_name": "Md. Rafique Ahmed",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-VNS-0012",
+      "FIR-2024-VNS-0087"
+    ],
+    "raw_name_variants": [
+      "Md. Rafique Ahmed",
+      "Rafiq Ahmed"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_PER_32aba2e727",
+    "canonical_name": "Ananya Sen",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "CYBER-2024-GGM-0451"
+    ],
+    "raw_name_variants": [
+      "Ananya Sen"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_c04f5b279a",
+    "canonical_name": "Meena Agrawal",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "CYBER-2024-VNS-0198"
+    ],
+    "raw_name_variants": [
+      "Meena Agrawal"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_83f287edbf",
+    "canonical_name": "Sigra Varanasi",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "CYBER-2024-VNS-0198"
+    ],
+    "raw_name_variants": [
+      "Sigra Varanasi"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_c46353045b",
+    "canonical_name": "Ranveer Yadav",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-GUR-0101"
+    ],
+    "raw_name_variants": [
+      "Ranveer Yadav"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_cda8c58d62",
+    "canonical_name": "Isaac Borra",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-LUC-0102"
+    ],
+    "raw_name_variants": [
+      "Isaac Borra"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_5f0f5f3db6",
+    "canonical_name": "Radha Pai",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-LUC-0103"
+    ],
+    "raw_name_variants": [
+      "Radha Pai"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_feb97798ed",
+    "canonical_name": "Ryan Sharma",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-VAR-0104"
+    ],
+    "raw_name_variants": [
+      "Ryan Sharma"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_61deffaa0b",
+    "canonical_name": "Vedant Mann",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-GUR-0107"
+    ],
+    "raw_name_variants": [
+      "Vedant Mann"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_312c5ab880",
+    "canonical_name": "Janya Gaba",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-VAR-0108"
+    ],
+    "raw_name_variants": [
+      "Janya Gaba"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_2e5d728072",
+    "canonical_name": "Isaac Bakshi",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-VAR-0109"
+    ],
+    "raw_name_variants": [
+      "Isaac Bakshi"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_187fc2eaf6",
+    "canonical_name": "Ekavir Varkey",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-GUR-0110"
+    ],
+    "raw_name_variants": [
+      "Ekavir Varkey"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_a7b80c6249",
+    "canonical_name": "Gunbir Parmer",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-LUC-0111"
+    ],
+    "raw_name_variants": [
+      "Gunbir Parmer"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_10242008e1",
+    "canonical_name": "Meghana Deep",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-GUR-0113"
+    ],
+    "raw_name_variants": [
+      "Meghana Deep"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_6fec4a2e94",
+    "canonical_name": "Dalbir Khosla",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-GUR-0114"
+    ],
+    "raw_name_variants": [
+      "Dalbir Khosla"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_ef2ef32f38",
+    "canonical_name": "Anita Manda",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-LUC-0115"
+    ],
+    "raw_name_variants": [
+      "Anita Manda"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_908aff90e1",
+    "canonical_name": "Benjamin Morar",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-LUC-0117"
+    ],
+    "raw_name_variants": [
+      "Benjamin Morar"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_f15269dd58",
+    "canonical_name": "Yash Gade",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-VAR-0119"
+    ],
+    "raw_name_variants": [
+      "Yash Gade"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_255c955fac",
+    "canonical_name": "Michael Prakash",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-VAR-0120"
+    ],
+    "raw_name_variants": [
+      "Michael Prakash"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_60da90b553",
+    "canonical_name": "Alka Wable",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-LUC-0122"
+    ],
+    "raw_name_variants": [
+      "Alka Wable"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_4711107ec9",
+    "canonical_name": "Mohini Prakash",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-VAR-0123"
+    ],
+    "raw_name_variants": [
+      "Mohini Prakash"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_72a9233a51",
+    "canonical_name": "Ekansh Keer",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-GUR-0124"
+    ],
+    "raw_name_variants": [
+      "Ekansh Keer"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_de479bda01",
+    "canonical_name": "Raagini Boase",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-VAR-0127"
+    ],
+    "raw_name_variants": [
+      "Raagini Boase"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_8fb2e9d510",
+    "canonical_name": "Vidhi Dubey",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-LUC-0128"
+    ],
+    "raw_name_variants": [
+      "Vidhi Dubey"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_26865561f4",
+    "canonical_name": "Veer Balay",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-VAR-0129"
+    ],
+    "raw_name_variants": [
+      "Veer Balay"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_9e721e3b51",
+    "canonical_name": "Yuvraj Loke",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-LUC-0130"
+    ],
+    "raw_name_variants": [
+      "Yuvraj Loke"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_b9d7fd5d59",
+    "canonical_name": "Hemal Jani",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-GUR-0131"
+    ],
+    "raw_name_variants": [
+      "Hemal Jani"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_1dbff3b057",
+    "canonical_name": "Diya Bora",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-LUC-0134"
+    ],
+    "raw_name_variants": [
+      "Diya Bora"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_990ce28b0c",
+    "canonical_name": "Pahal Goswami",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-GUR-0135"
+    ],
+    "raw_name_variants": [
+      "Pahal Goswami"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_b14db4fecb",
+    "canonical_name": "Yash Soman",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-GUR-0136"
+    ],
+    "raw_name_variants": [
+      "Yash Soman"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_790daffe6a",
+    "canonical_name": "Aadi Naik",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-GUR-0138"
+    ],
+    "raw_name_variants": [
+      "Aadi Naik"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_d25f5d5e1d",
+    "canonical_name": "Nitesh Raghavan",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-VAR-0139"
+    ],
+    "raw_name_variants": [
+      "Nitesh Raghavan"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_d8acd3cca5",
+    "canonical_name": "Ishita Kade",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-LUC-0141"
+    ],
+    "raw_name_variants": [
+      "Ishita Kade"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_bb3a2b3f79",
+    "canonical_name": "Oni Virk",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-LUC-0143"
+    ],
+    "raw_name_variants": [
+      "Oni Virk"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_4193642a24",
+    "canonical_name": "Rushil Saini",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-VAR-0144"
+    ],
+    "raw_name_variants": [
+      "Rushil Saini"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_c5c7633303",
+    "canonical_name": "Garima Bala",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-VAR-0145"
+    ],
+    "raw_name_variants": [
+      "Garima Bala"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_090ea929df",
+    "canonical_name": "Pallavi Malhotra",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-GUR-0146"
+    ],
+    "raw_name_variants": [
+      "Pallavi Malhotra"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PER_d88f47b966",
+    "canonical_name": "Tanay Vaidya",
+    "entity_type": "PERSON",
+    "source_case_ids": [
+      "FIR-2024-VAR-0147"
+    ],
+    "raw_name_variants": [
+      "Tanay Vaidya"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_5138ddd7ed",
+    "canonical_name": "+919811122334",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-GGM-0451",
+      "CYBER-2024-VNS-0198",
+      "FIR-2024-VNS-0012"
+    ],
+    "raw_name_variants": [
+      "+919811122334"
+    ],
+    "occurrence_count": 3
+  },
+  {
+    "entity_id": "ENT_PHO_7a0eb6ca6d",
+    "canonical_name": "+919890267122",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0502",
+      "CYBER-2024-GUR-0507"
+    ],
+    "raw_name_variants": [
+      "+919890267122"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_PHO_9fb7c48e5c",
+    "canonical_name": "+919831361812",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0503",
+      "CYBER-2024-GUR-0514"
+    ],
+    "raw_name_variants": [
+      "+919831361812"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_PHO_4b494015e3",
+    "canonical_name": "+919883871890",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0506",
+      "CYBER-2024-GUR-0513"
+    ],
+    "raw_name_variants": [
+      "+919883871890"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_PHO_f3636d651b",
+    "canonical_name": "+919836738452",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0510",
+      "CYBER-2024-VAR-0512"
+    ],
+    "raw_name_variants": [
+      "+919836738452"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_PHO_7c5b9367f8",
+    "canonical_name": "+919882017516",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0515",
+      "CYBER-2024-VAR-0527"
+    ],
+    "raw_name_variants": [
+      "+919882017516"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_PHO_9955c0526b",
+    "canonical_name": "+919863238057",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0501"
+    ],
+    "raw_name_variants": [
+      "+919863238057"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_876e86a78a",
+    "canonical_name": "+919881922443",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0504"
+    ],
+    "raw_name_variants": [
+      "+919881922443"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_d65b2dd677",
+    "canonical_name": "+919888777447",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0505"
+    ],
+    "raw_name_variants": [
+      "+919888777447"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_e83d56adc7",
+    "canonical_name": "+919841514326",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0508"
+    ],
+    "raw_name_variants": [
+      "+919841514326"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_355b069ace",
+    "canonical_name": "+919882398083",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0509"
+    ],
+    "raw_name_variants": [
+      "+919882398083"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_c81043e572",
+    "canonical_name": "+919818770247",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0511"
+    ],
+    "raw_name_variants": [
+      "+919818770247"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_d6c2080c0d",
+    "canonical_name": "+919837888820",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0516"
+    ],
+    "raw_name_variants": [
+      "+919837888820"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_d763238d0f",
+    "canonical_name": "+919869549527",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0517"
+    ],
+    "raw_name_variants": [
+      "+919869549527"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_366dc9d237",
+    "canonical_name": "+919817275149",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0518"
+    ],
+    "raw_name_variants": [
+      "+919817275149"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_fdbf276df6",
+    "canonical_name": "+919868802946",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0519"
+    ],
+    "raw_name_variants": [
+      "+919868802946"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_866866b159",
+    "canonical_name": "+919896268397",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0520"
+    ],
+    "raw_name_variants": [
+      "+919896268397"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_2dcd2c391b",
+    "canonical_name": "+919888990506",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0521"
+    ],
+    "raw_name_variants": [
+      "+919888990506"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_838bc14d91",
+    "canonical_name": "+919844917589",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0522"
+    ],
+    "raw_name_variants": [
+      "+919844917589"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_b9c8a9ea90",
+    "canonical_name": "+919816086345",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0523"
+    ],
+    "raw_name_variants": [
+      "+919816086345"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_25d7de86f3",
+    "canonical_name": "+919862343121",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0524"
+    ],
+    "raw_name_variants": [
+      "+919862343121"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_e51bb46e75",
+    "canonical_name": "+919821490777",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0525"
+    ],
+    "raw_name_variants": [
+      "+919821490777"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_cabc976404",
+    "canonical_name": "+919894216001",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0526"
+    ],
+    "raw_name_variants": [
+      "+919894216001"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_506592d25f",
+    "canonical_name": "+919854099326",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0528"
+    ],
+    "raw_name_variants": [
+      "+919854099326"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_11525aa706",
+    "canonical_name": "+919825898299",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0529"
+    ],
+    "raw_name_variants": [
+      "+919825898299"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_deecf02553",
+    "canonical_name": "+919880591959",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0530"
+    ],
+    "raw_name_variants": [
+      "+919880591959"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_e29092173c",
+    "canonical_name": "+919895756900",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0531"
+    ],
+    "raw_name_variants": [
+      "+919895756900"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_b38d1fe8c0",
+    "canonical_name": "+919852704903",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0532"
+    ],
+    "raw_name_variants": [
+      "+919852704903"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_PHO_ecb6a544fe",
+    "canonical_name": "+919898930456",
+    "entity_type": "PHONE",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0533"
+    ],
+    "raw_name_variants": [
+      "+919898930456"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_UPI_fbb77e9a6e",
+    "canonical_name": "quickcash99@okhdfcbank",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-GGM-0451",
+      "CYBER-2024-VNS-0198",
+      "FIR-2024-VNS-0012",
+      "FIR-2024-VNS-0087"
+    ],
+    "raw_name_variants": [
+      "quickcash99@okhdfcbank"
+    ],
+    "occurrence_count": 4
+  },
+  {
+    "entity_id": "ENT_UPI_995b3f061b",
+    "canonical_name": "bhavya71610@okhdfcbank",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0501",
+      "CYBER-2024-VAR-0517"
+    ],
+    "raw_name_variants": [
+      "bhavya71610@okhdfcbank"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_UPI_1b7db3e649",
+    "canonical_name": "rkhare885@ybl",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0502",
+      "CYBER-2024-VAR-0531"
+    ],
+    "raw_name_variants": [
+      "rkhare885@ybl"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_UPI_7940f1b827",
+    "canonical_name": "vbuch620@icici",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0507",
+      "CYBER-2024-LUC-0515"
+    ],
+    "raw_name_variants": [
+      "vbuch620@icici"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_UPI_af541d61c9",
+    "canonical_name": "dugaraar955@axisbank",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0508",
+      "CYBER-2024-GUR-0522"
+    ],
+    "raw_name_variants": [
+      "dugaraar955@axisbank"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_UPI_fcb4ebc230",
+    "canonical_name": "krishjai640@sbi",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0511",
+      "CYBER-2024-LUC-0516"
+    ],
+    "raw_name_variants": [
+      "krishjai640@sbi"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_UPI_c2f8b02bfe",
+    "canonical_name": "baldevik281@ybl",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0514",
+      "CYBER-2024-GUR-0524"
+    ],
+    "raw_name_variants": [
+      "baldevik281@ybl"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_UPI_e69ca265ba",
+    "canonical_name": "dubewish859@axisbank",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0519",
+      "CYBER-2024-VAR-0527"
+    ],
+    "raw_name_variants": [
+      "dubewish859@axisbank"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_UPI_926fc4a815",
+    "canonical_name": "edubey342@axisbank",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0523",
+      "CYBER-2024-VAR-0532"
+    ],
+    "raw_name_variants": [
+      "edubey342@axisbank"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_UPI_159ab12b0e",
+    "canonical_name": "wkohli543@axisbank",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0503"
+    ],
+    "raw_name_variants": [
+      "wkohli543@axisbank"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_UPI_1fd6ecefad",
+    "canonical_name": "harish71171@paytm",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0504"
+    ],
+    "raw_name_variants": [
+      "harish71171@paytm"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_UPI_901ddbf441",
+    "canonical_name": "janiamar875@sbi",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0505"
+    ],
+    "raw_name_variants": [
+      "janiamar875@sbi"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_UPI_3a0a3c085e",
+    "canonical_name": "ryanbahr122@ybl",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0506"
+    ],
+    "raw_name_variants": [
+      "ryanbahr122@ybl"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_UPI_10a072c901",
+    "canonical_name": "anitanay386@axisbank",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0509"
+    ],
+    "raw_name_variants": [
+      "anitanay386@axisbank"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_UPI_d3e5056ad0",
+    "canonical_name": "reddygir36@icici",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0510"
+    ],
+    "raw_name_variants": [
+      "reddygir36@icici"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_UPI_d92fa6fbc7",
+    "canonical_name": "ushah768@ybl",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0512"
+    ],
+    "raw_name_variants": [
+      "ushah768@ybl"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_UPI_d51513be3d",
+    "canonical_name": "jonathan676@axisbank",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0513"
+    ],
+    "raw_name_variants": [
+      "jonathan676@axisbank"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_UPI_b2ecd5fb3f",
+    "canonical_name": "aarna54877@sbi",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0518"
+    ],
+    "raw_name_variants": [
+      "aarna54877@sbi"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_UPI_4786c288fa",
+    "canonical_name": "zayan31571@icici",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0520"
+    ],
+    "raw_name_variants": [
+      "zayan31571@icici"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_UPI_f024915249",
+    "canonical_name": "shagaura877@ybl",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0521"
+    ],
+    "raw_name_variants": [
+      "shagaura877@ybl"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_UPI_6c7626e363",
+    "canonical_name": "guhazarn597@paytm",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0525"
+    ],
+    "raw_name_variants": [
+      "guhazarn597@paytm"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_UPI_a03ee1f010",
+    "canonical_name": "pallauda143@ybl",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0526"
+    ],
+    "raw_name_variants": [
+      "pallauda143@ybl"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_UPI_8dc7807961",
+    "canonical_name": "saanvi9843@paytm",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0528"
+    ],
+    "raw_name_variants": [
+      "saanvi9843@paytm"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_UPI_2455245697",
+    "canonical_name": "frederic120@axisbank",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0529"
+    ],
+    "raw_name_variants": [
+      "frederic120@axisbank"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_UPI_202c4e1e1e",
+    "canonical_name": "mhalder953@paytm",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0530"
+    ],
+    "raw_name_variants": [
+      "mhalder953@paytm"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_UPI_88e31b6bc0",
+    "canonical_name": "pandeych664@axisbank",
+    "entity_type": "UPI",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0533"
+    ],
+    "raw_name_variants": [
+      "pandeych664@axisbank"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_VEH_422c5e1f36",
+    "canonical_name": "UP65AB1234",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-LKO-0310",
+      "FIR-2024-VNS-0012"
+    ],
+    "raw_name_variants": [
+      "UP65AB1234"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_VEH_1840a1ef7c",
+    "canonical_name": "UP65EF1341",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-GUR-0113",
+      "FIR-2024-VAR-0108"
+    ],
+    "raw_name_variants": [
+      "UP65EF1341"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_VEH_ec96fa1971",
+    "canonical_name": "HR26JK7947",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-GUR-0121",
+      "FIR-2024-LUC-0128"
+    ],
+    "raw_name_variants": [
+      "HR26JK7947"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_VEH_a341984bea",
+    "canonical_name": "UP65EF2695",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-GUR-0132",
+      "FIR-2024-VAR-0129"
+    ],
+    "raw_name_variants": [
+      "UP65EF2695"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_VEH_232acc1238",
+    "canonical_name": "UP32EF9214",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-LUC-0102"
+    ],
+    "raw_name_variants": [
+      "UP32EF9214"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_VEH_d6610f08dd",
+    "canonical_name": "UP32GH8354",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-LUC-0103"
+    ],
+    "raw_name_variants": [
+      "UP32GH8354"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_VEH_a179d616be",
+    "canonical_name": "UP65CD4232",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-GUR-0106"
+    ],
+    "raw_name_variants": [
+      "UP65CD4232"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_VEH_6fb2048f22",
+    "canonical_name": "UP32GH7299",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-VAR-0109"
+    ],
+    "raw_name_variants": [
+      "UP32GH7299"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_VEH_ce7d3155dd",
+    "canonical_name": "HR26AB5640",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-GUR-0110"
+    ],
+    "raw_name_variants": [
+      "HR26AB5640"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_VEH_a8e0bae50c",
+    "canonical_name": "UP32BC2234",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-LUC-0111"
+    ],
+    "raw_name_variants": [
+      "UP32BC2234"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_VEH_466dc664d7",
+    "canonical_name": "UP32GH1672",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-GUR-0114"
+    ],
+    "raw_name_variants": [
+      "UP32GH1672"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_VEH_3ccc3abd1e",
+    "canonical_name": "HR26GH2288",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-LUC-0117"
+    ],
+    "raw_name_variants": [
+      "HR26GH2288"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_VEH_501bbafc94",
+    "canonical_name": "UP65EF2275",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-VAR-0123"
+    ],
+    "raw_name_variants": [
+      "UP65EF2275"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_VEH_386e9e9f0e",
+    "canonical_name": "UP65CD4460",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-LUC-0130"
+    ],
+    "raw_name_variants": [
+      "UP65CD4460"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_VEH_5303c08a23",
+    "canonical_name": "HR26JK7843",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-GUR-0133"
+    ],
+    "raw_name_variants": [
+      "HR26JK7843"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_VEH_83781e95b1",
+    "canonical_name": "UP32BC4871",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-VAR-0137"
+    ],
+    "raw_name_variants": [
+      "UP32BC4871"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_VEH_b743eecb31",
+    "canonical_name": "UP65EF8245",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-LUC-0140"
+    ],
+    "raw_name_variants": [
+      "UP65EF8245"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_VEH_496bb09991",
+    "canonical_name": "UP65GH8538",
+    "entity_type": "VEHICLE",
+    "source_case_ids": [
+      "FIR-2024-LUC-0141"
+    ],
+    "raw_name_variants": [
+      "UP65GH8538"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_GPE_a59f6598a6",
+    "canonical_name": "Gurugram",
+    "entity_type": "GPE",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0502",
+      "CYBER-2024-GUR-0503",
+      "CYBER-2024-GUR-0505",
+      "CYBER-2024-GUR-0506",
+      "CYBER-2024-GUR-0507",
+      "CYBER-2024-GUR-0508",
+      "CYBER-2024-GUR-0513",
+      "CYBER-2024-GUR-0514",
+      "CYBER-2024-GUR-0519",
+      "CYBER-2024-GUR-0521",
+      "CYBER-2024-GUR-0522",
+      "CYBER-2024-GUR-0523",
+      "CYBER-2024-GUR-0524",
+      "CYBER-2024-GUR-0525",
+      "CYBER-2024-GUR-0526",
+      "CYBER-2024-GUR-0529",
+      "CYBER-2024-GUR-0530",
+      "CYBER-2024-GUR-0533"
+    ],
+    "raw_name_variants": [
+      "Gurugram"
+    ],
+    "occurrence_count": 18
+  },
+  {
+    "entity_id": "ENT_GPE_f0bddb3cc0",
+    "canonical_name": "Lucknow",
+    "entity_type": "GPE",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0501",
+      "CYBER-2024-LUC-0504",
+      "CYBER-2024-LUC-0509",
+      "CYBER-2024-LUC-0511",
+      "CYBER-2024-LUC-0515",
+      "CYBER-2024-LUC-0516",
+      "CYBER-2024-LUC-0518",
+      "FIR-2024-VNS-0087"
+    ],
+    "raw_name_variants": [
+      "Lucknow"
+    ],
+    "occurrence_count": 8
+  },
+  {
+    "entity_id": "ENT_GPE_ee2349eb6f",
+    "canonical_name": "Varanasi",
+    "entity_type": "GPE",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0510",
+      "CYBER-2024-VAR-0512",
+      "CYBER-2024-VAR-0517",
+      "CYBER-2024-VAR-0520",
+      "CYBER-2024-VAR-0527",
+      "CYBER-2024-VAR-0528",
+      "CYBER-2024-VAR-0531",
+      "CYBER-2024-VAR-0532"
+    ],
+    "raw_name_variants": [
+      "Varanasi"
+    ],
+    "occurrence_count": 8
+  },
+  {
+    "entity_id": "ENT_GPE_8dcbf68858",
+    "canonical_name": "Taipei",
+    "entity_type": "GPE",
+    "source_case_ids": [
+      "CYBER-2024-GGM-0451"
+    ],
+    "raw_name_variants": [
+      "Taipei"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_GPE_6b72fdae4a",
+    "canonical_name": "Cantt",
+    "entity_type": "GPE",
+    "source_case_ids": [
+      "FIR-2024-VNS-0087"
+    ],
+    "raw_name_variants": [
+      "Cantt"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_GPE_202c4e1e1e",
+    "canonical_name": "Mhalder953@Paytm",
+    "entity_type": "GPE",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0530"
+    ],
+    "raw_name_variants": [
+      "Mhalder953@Paytm"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_de7c1dd736",
+    "canonical_name": "Gurugram Police Station",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0101",
+      "FIR-2024-GUR-0106",
+      "FIR-2024-GUR-0107",
+      "FIR-2024-GUR-0110",
+      "FIR-2024-GUR-0113",
+      "FIR-2024-GUR-0114",
+      "FIR-2024-GUR-0116",
+      "FIR-2024-GUR-0121",
+      "FIR-2024-GUR-0124",
+      "FIR-2024-GUR-0125",
+      "FIR-2024-GUR-0126",
+      "FIR-2024-GUR-0131",
+      "FIR-2024-GUR-0132",
+      "FIR-2024-GUR-0133",
+      "FIR-2024-GUR-0135",
+      "FIR-2024-GUR-0136",
+      "FIR-2024-GUR-0138",
+      "FIR-2024-GUR-0142",
+      "FIR-2024-GUR-0146"
+    ],
+    "raw_name_variants": [
+      "Gurugram Police Station"
+    ],
+    "occurrence_count": 19
+  },
+  {
+    "entity_id": "ENT_ORG_ad7a4ad558",
+    "canonical_name": "Lucknow Police Station",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LUC-0102",
+      "FIR-2024-LUC-0103",
+      "FIR-2024-LUC-0105",
+      "FIR-2024-LUC-0111",
+      "FIR-2024-LUC-0115",
+      "FIR-2024-LUC-0117",
+      "FIR-2024-LUC-0118",
+      "FIR-2024-LUC-0122",
+      "FIR-2024-LUC-0128",
+      "FIR-2024-LUC-0130",
+      "FIR-2024-LUC-0134",
+      "FIR-2024-LUC-0140",
+      "FIR-2024-LUC-0141",
+      "FIR-2024-LUC-0143"
+    ],
+    "raw_name_variants": [
+      "Lucknow Police Station"
+    ],
+    "occurrence_count": 14
+  },
+  {
+    "entity_id": "ENT_ORG_937b6b99c4",
+    "canonical_name": "Varanasi Police Station",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VAR-0104",
+      "FIR-2024-VAR-0108",
+      "FIR-2024-VAR-0109",
+      "FIR-2024-VAR-0112",
+      "FIR-2024-VAR-0119",
+      "FIR-2024-VAR-0120",
+      "FIR-2024-VAR-0123",
+      "FIR-2024-VAR-0127",
+      "FIR-2024-VAR-0129",
+      "FIR-2024-VAR-0137",
+      "FIR-2024-VAR-0139",
+      "FIR-2024-VAR-0144",
+      "FIR-2024-VAR-0145",
+      "FIR-2024-VAR-0147"
+    ],
+    "raw_name_variants": [
+      "Varanasi Police Station"
+    ],
+    "occurrence_count": 14
+  },
+  {
+    "entity_id": "ENT_ORG_13888e58c3",
+    "canonical_name": "Front Door Breach",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0114",
+      "FIR-2024-GUR-0126",
+      "FIR-2024-GUR-0132",
+      "FIR-2024-GUR-0133",
+      "FIR-2024-LUC-0102",
+      "FIR-2024-LUC-0103",
+      "FIR-2024-LUC-0115",
+      "FIR-2024-LUC-0118",
+      "FIR-2024-LUC-0122",
+      "FIR-2024-VAR-0108",
+      "FIR-2024-VAR-0119",
+      "FIR-2024-VAR-0137",
+      "FIR-2024-VAR-0144"
+    ],
+    "raw_name_variants": [
+      "Front Door Breach"
+    ],
+    "occurrence_count": 13
+  },
+  {
+    "entity_id": "ENT_ORG_4a35bcc78f",
+    "canonical_name": "Automated Threat WhatsApp Messages",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0506",
+      "CYBER-2024-GUR-0508",
+      "CYBER-2024-GUR-0514",
+      "CYBER-2024-GUR-0522",
+      "CYBER-2024-GUR-0523",
+      "CYBER-2024-GUR-0525",
+      "CYBER-2024-GUR-0529",
+      "CYBER-2024-GUR-0530",
+      "CYBER-2024-GUR-0533",
+      "CYBER-2024-LUC-0501",
+      "CYBER-2024-VAR-0510"
+    ],
+    "raw_name_variants": [
+      "Automated Threat WhatsApp Messages"
+    ],
+    "occurrence_count": 11
+  },
+  {
+    "entity_id": "ENT_ORG_36e3839832",
+    "canonical_name": "Contact Harvesting",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0506",
+      "CYBER-2024-GUR-0508",
+      "CYBER-2024-GUR-0514",
+      "CYBER-2024-GUR-0522",
+      "CYBER-2024-GUR-0523",
+      "CYBER-2024-GUR-0525",
+      "CYBER-2024-GUR-0529",
+      "CYBER-2024-GUR-0530",
+      "CYBER-2024-GUR-0533",
+      "CYBER-2024-LUC-0501",
+      "CYBER-2024-VAR-0510"
+    ],
+    "raw_name_variants": [
+      "Contact Harvesting"
+    ],
+    "occurrence_count": 11
+  },
+  {
+    "entity_id": "ENT_ORG_e52c6a7377",
+    "canonical_name": "Microfinance Ltd. Suspects",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0506",
+      "CYBER-2024-GUR-0508",
+      "CYBER-2024-GUR-0514",
+      "CYBER-2024-GUR-0522",
+      "CYBER-2024-GUR-0523",
+      "CYBER-2024-GUR-0525",
+      "CYBER-2024-GUR-0529",
+      "CYBER-2024-GUR-0530",
+      "CYBER-2024-GUR-0533",
+      "CYBER-2024-LUC-0501",
+      "CYBER-2024-VAR-0510"
+    ],
+    "raw_name_variants": [
+      "Microfinance Ltd. Suspects"
+    ],
+    "occurrence_count": 11
+  },
+  {
+    "entity_id": "ENT_ORG_ccdd70d042",
+    "canonical_name": "Predatory Loan App Contact Extortion",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0506",
+      "CYBER-2024-GUR-0508",
+      "CYBER-2024-GUR-0514",
+      "CYBER-2024-GUR-0522",
+      "CYBER-2024-GUR-0523",
+      "CYBER-2024-GUR-0525",
+      "CYBER-2024-GUR-0529",
+      "CYBER-2024-GUR-0530",
+      "CYBER-2024-GUR-0533",
+      "CYBER-2024-LUC-0501",
+      "CYBER-2024-VAR-0510"
+    ],
+    "raw_name_variants": [
+      "Predatory Loan App Contact Extortion"
+    ],
+    "occurrence_count": 11
+  },
+  {
+    "entity_id": "ENT_ORG_8b55a3b42e",
+    "canonical_name": "Spyware APK",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0506",
+      "CYBER-2024-GUR-0508",
+      "CYBER-2024-GUR-0514",
+      "CYBER-2024-GUR-0522",
+      "CYBER-2024-GUR-0523",
+      "CYBER-2024-GUR-0525",
+      "CYBER-2024-GUR-0529",
+      "CYBER-2024-GUR-0530",
+      "CYBER-2024-GUR-0533",
+      "CYBER-2024-LUC-0501",
+      "CYBER-2024-VAR-0510"
+    ],
+    "raw_name_variants": [
+      "Spyware APK"
+    ],
+    "occurrence_count": 11
+  },
+  {
+    "entity_id": "ENT_ORG_dd37c2d727",
+    "canonical_name": "APK",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0502",
+      "CYBER-2024-GUR-0507",
+      "CYBER-2024-GUR-0513",
+      "CYBER-2024-LUC-0504",
+      "CYBER-2024-LUC-0515",
+      "CYBER-2024-VAR-0512",
+      "CYBER-2024-VAR-0517",
+      "CYBER-2024-VAR-0520",
+      "CYBER-2024-VAR-0528",
+      "CYBER-2024-VAR-0532"
+    ],
+    "raw_name_variants": [
+      "APK"
+    ],
+    "occurrence_count": 10
+  },
+  {
+    "entity_id": "ENT_ORG_5811d8b550",
+    "canonical_name": "NetBanking IMPS",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0502",
+      "CYBER-2024-GUR-0507",
+      "CYBER-2024-GUR-0513",
+      "CYBER-2024-LUC-0504",
+      "CYBER-2024-LUC-0515",
+      "CYBER-2024-VAR-0512",
+      "CYBER-2024-VAR-0517",
+      "CYBER-2024-VAR-0520",
+      "CYBER-2024-VAR-0528",
+      "CYBER-2024-VAR-0532"
+    ],
+    "raw_name_variants": [
+      "NetBanking IMPS"
+    ],
+    "occurrence_count": 10
+  },
+  {
+    "entity_id": "ENT_ORG_029a9e41e8",
+    "canonical_name": "State Bank of India KYC Verification Desk",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0502",
+      "CYBER-2024-GUR-0507",
+      "CYBER-2024-GUR-0513",
+      "CYBER-2024-LUC-0504",
+      "CYBER-2024-LUC-0515",
+      "CYBER-2024-VAR-0512",
+      "CYBER-2024-VAR-0517",
+      "CYBER-2024-VAR-0520",
+      "CYBER-2024-VAR-0528",
+      "CYBER-2024-VAR-0532"
+    ],
+    "raw_name_variants": [
+      "State Bank of India KYC Verification Desk"
+    ],
+    "occurrence_count": 10
+  },
+  {
+    "entity_id": "ENT_ORG_8ed62c5afe",
+    "canonical_name": "WhatsApp Malicious APK",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0502",
+      "CYBER-2024-GUR-0507",
+      "CYBER-2024-GUR-0513",
+      "CYBER-2024-LUC-0504",
+      "CYBER-2024-LUC-0515",
+      "CYBER-2024-VAR-0512",
+      "CYBER-2024-VAR-0517",
+      "CYBER-2024-VAR-0520",
+      "CYBER-2024-VAR-0528",
+      "CYBER-2024-VAR-0532"
+    ],
+    "raw_name_variants": [
+      "WhatsApp Malicious APK"
+    ],
+    "occurrence_count": 10
+  },
+  {
+    "entity_id": "ENT_ORG_208afaafac",
+    "canonical_name": "WhatsApp Message + Link",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0502",
+      "CYBER-2024-GUR-0507",
+      "CYBER-2024-GUR-0513",
+      "CYBER-2024-LUC-0504",
+      "CYBER-2024-LUC-0515",
+      "CYBER-2024-VAR-0512",
+      "CYBER-2024-VAR-0517",
+      "CYBER-2024-VAR-0520",
+      "CYBER-2024-VAR-0528",
+      "CYBER-2024-VAR-0532"
+    ],
+    "raw_name_variants": [
+      "WhatsApp Message + Link"
+    ],
+    "occurrence_count": 10
+  },
+  {
+    "entity_id": "ENT_ORG_78bbf33a6c",
+    "canonical_name": "Window Forced",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0106",
+      "FIR-2024-GUR-0107",
+      "FIR-2024-GUR-0124",
+      "FIR-2024-LUC-0105",
+      "FIR-2024-LUC-0117",
+      "FIR-2024-LUC-0128",
+      "FIR-2024-LUC-0130",
+      "FIR-2024-LUC-0134",
+      "FIR-2024-VAR-0145"
+    ],
+    "raw_name_variants": [
+      "Window Forced"
+    ],
+    "occurrence_count": 9
+  },
+  {
+    "entity_id": "ENT_ORG_fe3761a5c9",
+    "canonical_name": "UPI QR Code Transfer",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0508",
+      "CYBER-2024-GUR-0522",
+      "CYBER-2024-GUR-0523",
+      "CYBER-2024-GUR-0525",
+      "CYBER-2024-GUR-0529",
+      "CYBER-2024-GUR-0530",
+      "CYBER-2024-GUR-0533",
+      "CYBER-2024-LUC-0501",
+      "CYBER-2024-VAR-0510"
+    ],
+    "raw_name_variants": [
+      "UPI QR Code Transfer"
+    ],
+    "occurrence_count": 9
+  },
+  {
+    "entity_id": "ENT_ORG_d8a15da63a",
+    "canonical_name": "Fake Investment Telegram Group",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0503",
+      "CYBER-2024-GUR-0505",
+      "CYBER-2024-GUR-0519",
+      "CYBER-2024-GUR-0524",
+      "CYBER-2024-GUR-0526",
+      "CYBER-2024-LUC-0511",
+      "CYBER-2024-LUC-0518",
+      "CYBER-2024-VAR-0527",
+      "CYBER-2024-VAR-0531"
+    ],
+    "raw_name_variants": [
+      "Fake Investment Telegram Group"
+    ],
+    "occurrence_count": 9
+  },
+  {
+    "entity_id": "ENT_ORG_6c2f47c107",
+    "canonical_name": "Global Rating & Review Consultancy",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0503",
+      "CYBER-2024-GUR-0505",
+      "CYBER-2024-GUR-0519",
+      "CYBER-2024-GUR-0524",
+      "CYBER-2024-GUR-0526",
+      "CYBER-2024-LUC-0511",
+      "CYBER-2024-LUC-0518",
+      "CYBER-2024-VAR-0527",
+      "CYBER-2024-VAR-0531"
+    ],
+    "raw_name_variants": [
+      "Global Rating & Review Consultancy"
+    ],
+    "occurrence_count": 9
+  },
+  {
+    "entity_id": "ENT_ORG_4736d3d647",
+    "canonical_name": "Spoofed Trading Dashboard Webapp",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0503",
+      "CYBER-2024-GUR-0505",
+      "CYBER-2024-GUR-0519",
+      "CYBER-2024-GUR-0524",
+      "CYBER-2024-GUR-0526",
+      "CYBER-2024-LUC-0511",
+      "CYBER-2024-LUC-0518",
+      "CYBER-2024-VAR-0527",
+      "CYBER-2024-VAR-0531"
+    ],
+    "raw_name_variants": [
+      "Spoofed Trading Dashboard Webapp"
+    ],
+    "occurrence_count": 9
+  },
+  {
+    "entity_id": "ENT_ORG_90bd3df240",
+    "canonical_name": "Telegram Bot & Group",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0503",
+      "CYBER-2024-GUR-0505",
+      "CYBER-2024-GUR-0519",
+      "CYBER-2024-GUR-0524",
+      "CYBER-2024-GUR-0526",
+      "CYBER-2024-LUC-0511",
+      "CYBER-2024-LUC-0518",
+      "CYBER-2024-VAR-0527",
+      "CYBER-2024-VAR-0531"
+    ],
+    "raw_name_variants": [
+      "Telegram Bot & Group"
+    ],
+    "occurrence_count": 9
+  },
+  {
+    "entity_id": "ENT_ORG_b1559cc9a1",
+    "canonical_name": "Elderly Resident House",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0101",
+      "FIR-2024-GUR-0106",
+      "FIR-2024-GUR-0138",
+      "FIR-2024-LUC-0115",
+      "FIR-2024-LUC-0118",
+      "FIR-2024-LUC-0140",
+      "FIR-2024-VAR-0108",
+      "FIR-2024-VAR-0139"
+    ],
+    "raw_name_variants": [
+      "Elderly Resident House"
+    ],
+    "occurrence_count": 8
+  },
+  {
+    "entity_id": "ENT_ORG_d891de9bf3",
+    "canonical_name": "Lock Picking",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0101",
+      "FIR-2024-GUR-0125",
+      "FIR-2024-GUR-0138",
+      "FIR-2024-GUR-0142",
+      "FIR-2024-LUC-0111",
+      "FIR-2024-LUC-0141",
+      "FIR-2024-VAR-0104",
+      "FIR-2024-VAR-0112"
+    ],
+    "raw_name_variants": [
+      "Lock Picking"
+    ],
+    "occurrence_count": 8
+  },
+  {
+    "entity_id": "ENT_ORG_40c566d4e5",
+    "canonical_name": "Armed Interception",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0113",
+      "FIR-2024-GUR-0116",
+      "FIR-2024-GUR-0131",
+      "FIR-2024-GUR-0136",
+      "FIR-2024-VAR-0109",
+      "FIR-2024-VAR-0123",
+      "FIR-2024-VAR-0127",
+      "FIR-2024-VAR-0139"
+    ],
+    "raw_name_variants": [
+      "Armed Interception"
+    ],
+    "occurrence_count": 8
+  },
+  {
+    "entity_id": "ENT_ORG_13fc4568a3",
+    "canonical_name": "Indira Nagar",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LUC-0102",
+      "FIR-2024-LUC-0105",
+      "FIR-2024-LUC-0111",
+      "FIR-2024-LUC-0143"
+    ],
+    "raw_name_variants": [
+      "Indira Nagar"
+    ],
+    "occurrence_count": 4
+  },
+  {
+    "entity_id": "ENT_ORG_c32160366f",
+    "canonical_name": "Immediate UPI Transfer",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0521",
+      "CYBER-2024-LUC-0509",
+      "CYBER-2024-LUC-0516"
+    ],
+    "raw_name_variants": [
+      "Immediate UPI Transfer"
+    ],
+    "occurrence_count": 3
+  },
+  {
+    "entity_id": "ENT_ORG_4d506fa8cb",
+    "canonical_name": "Spoofed SMS + Cellular Helpline",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0521",
+      "CYBER-2024-LUC-0509",
+      "CYBER-2024-LUC-0516"
+    ],
+    "raw_name_variants": [
+      "Spoofed SMS + Cellular Helpline"
+    ],
+    "occurrence_count": 3
+  },
+  {
+    "entity_id": "ENT_ORG_a7a3d45a6d",
+    "canonical_name": "State Electricity Board",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0521",
+      "CYBER-2024-LUC-0509",
+      "CYBER-2024-LUC-0516"
+    ],
+    "raw_name_variants": [
+      "State Electricity Board"
+    ],
+    "occurrence_count": 3
+  },
+  {
+    "entity_id": "ENT_ORG_65574605c3",
+    "canonical_name": "UPI VPA quickcash99@okhdfcbank",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GGM-0451",
+      "FIR-2024-VNS-0012"
+    ],
+    "raw_name_variants": [
+      "UPI ID quickcash99@okhdfcbank",
+      "UPI VPA quickcash99@okhdfcbank"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_ORG_4df327f2e9",
+    "canonical_name": "Rohania Bypass Junction",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VAR-0120",
+      "FIR-2024-VAR-0129"
+    ],
+    "raw_name_variants": [
+      "Rohania Bypass Junction"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_ORG_1b7db3e649",
+    "canonical_name": "rkhare885@ybl",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0502",
+      "CYBER-2024-VAR-0531"
+    ],
+    "raw_name_variants": [
+      "rkhare885@ybl"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_ORG_fcb4ebc230",
+    "canonical_name": "krishjai640@sbi",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0511",
+      "CYBER-2024-LUC-0516"
+    ],
+    "raw_name_variants": [
+      "krishjai640@sbi"
+    ],
+    "occurrence_count": 2
+  },
+  {
+    "entity_id": "ENT_ORG_f9a5d6ae30",
+    "canonical_name": "CBI",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GGM-0451"
+    ],
+    "raw_name_variants": [
+      "CBI"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_bfced2415a",
+    "canonical_name": "Clearance Escrow Security'",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GGM-0451"
+    ],
+    "raw_name_variants": [
+      "Clearance Escrow Security'"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_6e6b9d006c",
+    "canonical_name": "DLF Cyber City Gurugram",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GGM-0451"
+    ],
+    "raw_name_variants": [
+      "DLF Cyber City Gurugram"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_ec8202b6f9",
+    "canonical_name": "WhatsApp",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GGM-0451"
+    ],
+    "raw_name_variants": [
+      "WhatsApp"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_29020755f2",
+    "canonical_name": "the Delhi Customs Narcotics Bureau",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GGM-0451"
+    ],
+    "raw_name_variants": [
+      "the Delhi Customs Narcotics Bureau"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_c67e7b57af",
+    "canonical_name": "Transport Nagar",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LKO-0310"
+    ],
+    "raw_name_variants": [
+      "Transport Nagar"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_a18ec80f74",
+    "canonical_name": "Transport Nagar Logistics Hub Lucknow",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LKO-0310"
+    ],
+    "raw_name_variants": [
+      "Transport Nagar Logistics Hub Lucknow"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_bb33ac474d",
+    "canonical_name": "Watchman",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LKO-0310"
+    ],
+    "raw_name_variants": [
+      "Watchman"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_a8d0098048",
+    "canonical_name": "Chowk",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VNS-0087"
+    ],
+    "raw_name_variants": [
+      "Chowk"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_8bdf51646a",
+    "canonical_name": "Godowlia Market",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VNS-0087"
+    ],
+    "raw_name_variants": [
+      "Godowlia Market"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_12ddcbf42d",
+    "canonical_name": "Wholesale",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VNS-0087"
+    ],
+    "raw_name_variants": [
+      "Wholesale"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_87c01bcfdd",
+    "canonical_name": "INR 247,791.58",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0101"
+    ],
+    "raw_name_variants": [
+      "INR 247,791.58"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_e138bb5455",
+    "canonical_name": "INR 74,616.01",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LUC-0102"
+    ],
+    "raw_name_variants": [
+      "INR 74,616.01"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_8481a50bc7",
+    "canonical_name": "INR 163,276.08",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LUC-0103"
+    ],
+    "raw_name_variants": [
+      "INR 163,276.08"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_db74a87fef",
+    "canonical_name": "INR 167,172.66",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VAR-0104"
+    ],
+    "raw_name_variants": [
+      "INR 167,172.66"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_ec5dcf0fca",
+    "canonical_name": "Sigra Commercial Complex",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VAR-0104"
+    ],
+    "raw_name_variants": [
+      "Sigra Commercial Complex"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_27fbf6b082",
+    "canonical_name": "INR 135,832.73",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LUC-0105"
+    ],
+    "raw_name_variants": [
+      "INR 135,832.73"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_8276398bd2",
+    "canonical_name": "INR 219,158.65",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0106"
+    ],
+    "raw_name_variants": [
+      "INR 219,158.65"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_a9f746e357",
+    "canonical_name": "INR 102,131.22",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0107"
+    ],
+    "raw_name_variants": [
+      "INR 102,131.22"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_6a0e4836de",
+    "canonical_name": "INR 151,201.07",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VAR-0109"
+    ],
+    "raw_name_variants": [
+      "INR 151,201.07"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_ba78a91974",
+    "canonical_name": "INR 138,773.37",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LUC-0111"
+    ],
+    "raw_name_variants": [
+      "INR 138,773.37"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_5fb970fc1c",
+    "canonical_name": "INR 67,061.87",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VAR-0112"
+    ],
+    "raw_name_variants": [
+      "INR 67,061.87"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_57c9186d6d",
+    "canonical_name": "INR 95,000.00",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0113"
+    ],
+    "raw_name_variants": [
+      "INR 95,000.00"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_7ed011f054",
+    "canonical_name": "INR 173,992.38",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0114"
+    ],
+    "raw_name_variants": [
+      "INR 173,992.38"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_a002e1824f",
+    "canonical_name": "INR 13,525.75",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LUC-0115"
+    ],
+    "raw_name_variants": [
+      "INR 13,525.75"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_87eacf890c",
+    "canonical_name": "INR 102,518.34",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0116"
+    ],
+    "raw_name_variants": [
+      "INR 102,518.34"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_5d3dd3b4b1",
+    "canonical_name": "INR 38,253.46",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LUC-0117"
+    ],
+    "raw_name_variants": [
+      "INR 38,253.46"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_0381d8d7c5",
+    "canonical_name": "INR 34,733.80",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LUC-0118"
+    ],
+    "raw_name_variants": [
+      "INR 34,733.80"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_5d7689e67a",
+    "canonical_name": "INR 45,340.98",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VAR-0120"
+    ],
+    "raw_name_variants": [
+      "INR 45,340.98"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_09c0e09341",
+    "canonical_name": "INR 149,993.07",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0121"
+    ],
+    "raw_name_variants": [
+      "INR 149,993.07"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_abff26c188",
+    "canonical_name": "INR 127,019.32",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LUC-0122"
+    ],
+    "raw_name_variants": [
+      "INR 127,019.32"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_4070bde1fc",
+    "canonical_name": "Chowk Old City Alleys",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VAR-0123"
+    ],
+    "raw_name_variants": [
+      "Chowk Old City Alleys"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_890a9bd0f8",
+    "canonical_name": "INR 81,582.71",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VAR-0123"
+    ],
+    "raw_name_variants": [
+      "INR 81,582.71"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_d0598afb2a",
+    "canonical_name": "INR 65,826.22",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0124"
+    ],
+    "raw_name_variants": [
+      "INR 65,826.22"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_c1df729fa7",
+    "canonical_name": "INR 147,919.31",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0125"
+    ],
+    "raw_name_variants": [
+      "INR 147,919.31"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_bd750d93f1",
+    "canonical_name": "INR 53,769.18",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VAR-0127"
+    ],
+    "raw_name_variants": [
+      "INR 53,769.18"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_6327a237b1",
+    "canonical_name": "INR 241,932.32",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VAR-0129"
+    ],
+    "raw_name_variants": [
+      "INR 241,932.32"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_7ad09299a1",
+    "canonical_name": "INR 106,175.23",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LUC-0130"
+    ],
+    "raw_name_variants": [
+      "INR 106,175.23"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_089c75a9b6",
+    "canonical_name": "INR 228,470.42",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0131"
+    ],
+    "raw_name_variants": [
+      "INR 228,470.42"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_ff2e4deccd",
+    "canonical_name": "INR 82,674.98",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0132"
+    ],
+    "raw_name_variants": [
+      "INR 82,674.98"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_fd12ae5bb7",
+    "canonical_name": "INR 89,859.06",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0133"
+    ],
+    "raw_name_variants": [
+      "INR 89,859.06"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_7c660baf3e",
+    "canonical_name": "INR 17,860.32",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LUC-0134"
+    ],
+    "raw_name_variants": [
+      "INR 17,860.32"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_2de6937180",
+    "canonical_name": "INR 227,444.55",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0135"
+    ],
+    "raw_name_variants": [
+      "INR 227,444.55"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_b464030714",
+    "canonical_name": "INR 144,150.66",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0136"
+    ],
+    "raw_name_variants": [
+      "INR 144,150.66"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_153b481d01",
+    "canonical_name": "INR 185,471.38",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VAR-0137"
+    ],
+    "raw_name_variants": [
+      "INR 185,471.38"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_00bea87a08",
+    "canonical_name": "INR 6,673.38",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0138"
+    ],
+    "raw_name_variants": [
+      "INR 6,673.38"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_a3f841644f",
+    "canonical_name": "INR 134,402.42",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LUC-0140"
+    ],
+    "raw_name_variants": [
+      "INR 134,402.42"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_95bf0ef390",
+    "canonical_name": "INR 203,129.56",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LUC-0141"
+    ],
+    "raw_name_variants": [
+      "INR 203,129.56"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_60a4692a0d",
+    "canonical_name": "INR 89,409.57",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0142"
+    ],
+    "raw_name_variants": [
+      "INR 89,409.57"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_a1871386bf",
+    "canonical_name": "INR 97,033.16",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-LUC-0143"
+    ],
+    "raw_name_variants": [
+      "INR 97,033.16"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_45a46108cd",
+    "canonical_name": "INR 206,723.31",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VAR-0144"
+    ],
+    "raw_name_variants": [
+      "INR 206,723.31"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_b9f5ff8b54",
+    "canonical_name": "INR 151,457.30",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VAR-0145"
+    ],
+    "raw_name_variants": [
+      "INR 151,457.30"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_3b7ee72847",
+    "canonical_name": "INR 63,041.49",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-GUR-0146"
+    ],
+    "raw_name_variants": [
+      "INR 63,041.49"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_2b1957e08a",
+    "canonical_name": "INR 41,558.31",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VAR-0147"
+    ],
+    "raw_name_variants": [
+      "INR 41,558.31"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_7e92f2ea16",
+    "canonical_name": "Sarnath Archaeological Ring",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "FIR-2024-VAR-0147"
+    ],
+    "raw_name_variants": [
+      "Sarnath Archaeological Ring"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_a1e05c7811",
+    "canonical_name": "INR 198,592.07",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0501"
+    ],
+    "raw_name_variants": [
+      "INR 198,592.07"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_e6b89d0e44",
+    "canonical_name": "INR 111,690.30",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0503"
+    ],
+    "raw_name_variants": [
+      "INR 111,690.30"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_f0c8a76686",
+    "canonical_name": "INR 183,383.26",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0505"
+    ],
+    "raw_name_variants": [
+      "INR 183,383.26"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_3a0a3c085e",
+    "canonical_name": "ryanbahr122@ybl",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0506"
+    ],
+    "raw_name_variants": [
+      "ryanbahr122@ybl"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_0a54c0ef98",
+    "canonical_name": "INR 120,813.93",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0507"
+    ],
+    "raw_name_variants": [
+      "INR 120,813.93"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_7c2b1f7fde",
+    "canonical_name": "INR 165,603.52",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0508"
+    ],
+    "raw_name_variants": [
+      "INR 165,603.52"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_05e38a8ad5",
+    "canonical_name": "INR 331,254.33",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0509"
+    ],
+    "raw_name_variants": [
+      "INR 331,254.33"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_30542c268e",
+    "canonical_name": "INR 135,634.64",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0510"
+    ],
+    "raw_name_variants": [
+      "INR 135,634.64"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_d51852b326",
+    "canonical_name": "INR 191,222.43",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0511"
+    ],
+    "raw_name_variants": [
+      "INR 191,222.43"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_3b6e6870a3",
+    "canonical_name": "INR 27,191.31",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0514"
+    ],
+    "raw_name_variants": [
+      "INR 27,191.31"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_a5080ba1b4",
+    "canonical_name": "INR 80,304.63",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0515"
+    ],
+    "raw_name_variants": [
+      "INR 80,304.63"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_8d1a534e9b",
+    "canonical_name": "INR 69,339.24",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0516"
+    ],
+    "raw_name_variants": [
+      "INR 69,339.24"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_9dfe11db0e",
+    "canonical_name": "INR 200,873.70",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0517"
+    ],
+    "raw_name_variants": [
+      "INR 200,873.70"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_e1ce90d9db",
+    "canonical_name": "INR 26,364.18",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-LUC-0518"
+    ],
+    "raw_name_variants": [
+      "INR 26,364.18"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_2236ca0ed0",
+    "canonical_name": "INR 275,973.46",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0519"
+    ],
+    "raw_name_variants": [
+      "INR 275,973.46"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_72125a9819",
+    "canonical_name": "INR 251,883.12",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0520"
+    ],
+    "raw_name_variants": [
+      "INR 251,883.12"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_a464044bde",
+    "canonical_name": "INR 43,326.18",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0522"
+    ],
+    "raw_name_variants": [
+      "INR 43,326.18"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_3d48d761b3",
+    "canonical_name": "INR 274,475.83",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0523"
+    ],
+    "raw_name_variants": [
+      "INR 274,475.83"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_aab7d044e4",
+    "canonical_name": "INR 176,648.39",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0524"
+    ],
+    "raw_name_variants": [
+      "INR 176,648.39"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_1cc62e512a",
+    "canonical_name": "INR 211,081.79",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0525"
+    ],
+    "raw_name_variants": [
+      "INR 211,081.79"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_eb20862595",
+    "canonical_name": "INR 155,270.75",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0526"
+    ],
+    "raw_name_variants": [
+      "INR 155,270.75"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_8923496793",
+    "canonical_name": "INR 107,675.27",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0527"
+    ],
+    "raw_name_variants": [
+      "INR 107,675.27"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_a8f88f7b52",
+    "canonical_name": "INR 241,145.72",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0528"
+    ],
+    "raw_name_variants": [
+      "INR 241,145.72"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_294212dd61",
+    "canonical_name": "INR 207,127.45",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-GUR-0530"
+    ],
+    "raw_name_variants": [
+      "INR 207,127.45"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_9d2372708b",
+    "canonical_name": "INR 64,887.76",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0531"
+    ],
+    "raw_name_variants": [
+      "INR 64,887.76"
+    ],
+    "occurrence_count": 1
+  },
+  {
+    "entity_id": "ENT_ORG_bdf18b80d8",
+    "canonical_name": "INR 182,651.27",
+    "entity_type": "ORG",
+    "source_case_ids": [
+      "CYBER-2024-VAR-0532"
+    ],
+    "raw_name_variants": [
+      "INR 182,651.27"
+    ],
+    "occurrence_count": 1
+  }
+]
