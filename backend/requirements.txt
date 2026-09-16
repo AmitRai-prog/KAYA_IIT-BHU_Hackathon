@@ -1,0 +1,13 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pandas>=2.2.0
+faker>=24.0.0
+spacy>=3.7.4
+neo4j>=5.18.0
+sentence-transformers>=2.5.0
+scikit-learn>=1.4.0
+geopy>=2.4.1
+rapidfuzz>=3.6.1
+python-dotenv>=1.0.1
+anthropic>=0.20.0
+openai>=1.14.0
