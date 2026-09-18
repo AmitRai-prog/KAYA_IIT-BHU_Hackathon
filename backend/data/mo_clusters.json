@@ -1,0 +1,456 @@
+{
+  "generated_at": "2026-09-17T23:07:51.109035",
+  "summary": {
+    "total_cases": 85,
+    "cyber_clusters_count": 11,
+    "physical_clusters_count": 9,
+    "similar_mo_edges_count": 90,
+    "cross_domain_links_count": 4
+  },
+  "cyber_clusters": [
+    {
+      "cluster_id": "CYB_CL_00",
+      "domain": "cyber",
+      "case_ids": [
+        "CYBER-2024-GGM-0451",
+        "CYBER-2024-VNS-0198"
+      ],
+      "size": 2,
+      "confidence": 0.97,
+      "status": "Named Syndicate",
+      "is_syndicate": true,
+      "has_planted": true,
+      "membership_reasons": {
+        "CYBER-2024-GGM-0451": "pattern-only, confidence 97%",
+        "CYBER-2024-VNS-0198": "pattern-only, confidence 97%"
+      }
+    },
+    {
+      "cluster_id": "CYB_CL_01",
+      "domain": "cyber",
+      "case_ids": [
+        "CYBER-2024-GUR-0503",
+        "CYBER-2024-GUR-0505",
+        "CYBER-2024-GUR-0519",
+        "CYBER-2024-GUR-0524",
+        "CYBER-2024-GUR-0526",
+        "CYBER-2024-LUC-0511",
+        "CYBER-2024-LUC-0518"
+      ],
+      "size": 7,
+      "confidence": 0.5974,
+      "status": "Weak pattern needing manual review",
+      "is_syndicate": false,
+      "has_planted": false,
+      "membership_reasons": {
+        "CYBER-2024-GUR-0503": "pattern-only, confidence 59%",
+        "CYBER-2024-GUR-0505": "pattern-only, confidence 59%",
+        "CYBER-2024-GUR-0519": "pattern-only, confidence 59%",
+        "CYBER-2024-GUR-0524": "pattern-only, confidence 59%",
+        "CYBER-2024-GUR-0526": "pattern-only, confidence 59%",
+        "CYBER-2024-LUC-0511": "pattern-only, confidence 59%",
+        "CYBER-2024-LUC-0518": "pattern-only, confidence 59%"
+      }
+    },
+    {
+      "cluster_id": "CYB_CL_02",
+      "domain": "cyber",
+      "case_ids": [
+        "CYBER-2024-GUR-0506",
+        "CYBER-2024-GUR-0508",
+        "CYBER-2024-GUR-0514",
+        "CYBER-2024-GUR-0522",
+        "CYBER-2024-GUR-0523",
+        "CYBER-2024-GUR-0529",
+        "CYBER-2024-GUR-0533"
+      ],
+      "size": 7,
+      "confidence": 0.617,
+      "status": "Named Syndicate",
+      "is_syndicate": true,
+      "has_planted": false,
+      "membership_reasons": {
+        "CYBER-2024-GUR-0506": "pattern-only, confidence 61%",
+        "CYBER-2024-GUR-0508": "pattern-only, confidence 61%",
+        "CYBER-2024-GUR-0514": "pattern-only, confidence 61%",
+        "CYBER-2024-GUR-0522": "pattern-only, confidence 61%",
+        "CYBER-2024-GUR-0523": "pattern-only, confidence 61%",
+        "CYBER-2024-GUR-0529": "pattern-only, confidence 61%",
+        "CYBER-2024-GUR-0533": "pattern-only, confidence 61%"
+      }
+    },
+    {
+      "cluster_id": "CYB_CL_03",
+      "domain": "cyber",
+      "case_ids": [
+        "CYBER-2024-GUR-0502",
+        "CYBER-2024-GUR-0507",
+        "CYBER-2024-GUR-0513",
+        "CYBER-2024-LUC-0504",
+        "CYBER-2024-LUC-0515"
+      ],
+      "size": 5,
+      "confidence": 0.6731,
+      "status": "Named Syndicate",
+      "is_syndicate": true,
+      "has_planted": false,
+      "membership_reasons": {
+        "CYBER-2024-GUR-0502": "pattern-only, confidence 67%",
+        "CYBER-2024-GUR-0507": "pattern-only, confidence 67%",
+        "CYBER-2024-GUR-0513": "pattern-only, confidence 67%",
+        "CYBER-2024-LUC-0504": "pattern-only, confidence 67%",
+        "CYBER-2024-LUC-0515": "pattern-only, confidence 67%"
+      }
+    },
+    {
+      "cluster_id": "CYB_CL_04",
+      "domain": "cyber",
+      "case_ids": [
+        "CYBER-2024-VAR-0512",
+        "CYBER-2024-VAR-0517",
+        "CYBER-2024-VAR-0520",
+        "CYBER-2024-VAR-0528",
+        "CYBER-2024-VAR-0532"
+      ],
+      "size": 5,
+      "confidence": 0.5993,
+      "status": "Weak pattern needing manual review",
+      "is_syndicate": false,
+      "has_planted": false,
+      "membership_reasons": {
+        "CYBER-2024-VAR-0512": "pattern-only, confidence 59%",
+        "CYBER-2024-VAR-0517": "pattern-only, confidence 59%",
+        "CYBER-2024-VAR-0520": "pattern-only, confidence 59%",
+        "CYBER-2024-VAR-0528": "pattern-only, confidence 59%",
+        "CYBER-2024-VAR-0532": "pattern-only, confidence 59%"
+      }
+    },
+    {
+      "cluster_id": "CYB_CL_05",
+      "domain": "cyber",
+      "case_ids": [
+        "CYBER-2024-GUR-0525",
+        "CYBER-2024-GUR-0530"
+      ],
+      "size": 2,
+      "confidence": 0.5993,
+      "status": "Weak pattern needing manual review",
+      "is_syndicate": false,
+      "has_planted": false,
+      "membership_reasons": {
+        "CYBER-2024-GUR-0525": "pattern-only, confidence 59%",
+        "CYBER-2024-GUR-0530": "pattern-only, confidence 59%"
+      }
+    },
+    {
+      "cluster_id": "CYB_CL_06",
+      "domain": "cyber",
+      "case_ids": [
+        "CYBER-2024-VAR-0527",
+        "CYBER-2024-VAR-0531"
+      ],
+      "size": 2,
+      "confidence": 0.5984,
+      "status": "Weak pattern needing manual review",
+      "is_syndicate": false,
+      "has_planted": false,
+      "membership_reasons": {
+        "CYBER-2024-VAR-0527": "pattern-only, confidence 59%",
+        "CYBER-2024-VAR-0531": "pattern-only, confidence 59%"
+      }
+    },
+    {
+      "cluster_id": "CYB_CL_07",
+      "domain": "cyber",
+      "case_ids": [
+        "CYBER-2024-LUC-0509",
+        "CYBER-2024-LUC-0516"
+      ],
+      "size": 2,
+      "confidence": 0.5977,
+      "status": "Weak pattern needing manual review",
+      "is_syndicate": false,
+      "has_planted": false,
+      "membership_reasons": {
+        "CYBER-2024-LUC-0509": "pattern-only, confidence 59%",
+        "CYBER-2024-LUC-0516": "pattern-only, confidence 59%"
+      }
+    },
+    {
+      "cluster_id": "CYB_CL_08",
+      "domain": "cyber",
+      "case_ids": [
+        "CYBER-2024-LUC-0501"
+      ],
+      "size": 1,
+      "confidence": 0.0,
+      "status": "Weak pattern needing manual review",
+      "is_syndicate": false,
+      "has_planted": false,
+      "membership_reasons": {
+        "CYBER-2024-LUC-0501": "pattern-only, confidence 0%"
+      }
+    },
+    {
+      "cluster_id": "CYB_CL_09",
+      "domain": "cyber",
+      "case_ids": [
+        "CYBER-2024-VAR-0510"
+      ],
+      "size": 1,
+      "confidence": 0.0,
+      "status": "Weak pattern needing manual review",
+      "is_syndicate": false,
+      "has_planted": false,
+      "membership_reasons": {
+        "CYBER-2024-VAR-0510": "pattern-only, confidence 0%"
+      }
+    },
+    {
+      "cluster_id": "CYB_CL_10",
+      "domain": "cyber",
+      "case_ids": [
+        "CYBER-2024-GUR-0521"
+      ],
+      "size": 1,
+      "confidence": 0.0,
+      "status": "Weak pattern needing manual review",
+      "is_syndicate": false,
+      "has_planted": false,
+      "membership_reasons": {
+        "CYBER-2024-GUR-0521": "pattern-only, confidence 0%"
+      }
+    }
+  ],
+  "physical_clusters": [
+    {
+      "cluster_id": "PHYS_CL_00",
+      "domain": "physical",
+      "case_ids": [
+        "FIR-2024-LKO-0310",
+        "FIR-2024-VNS-0012",
+        "FIR-2024-VNS-0087"
+      ],
+      "size": 3,
+      "confidence": 0.97,
+      "status": "Named Syndicate",
+      "is_syndicate": true,
+      "has_planted": true,
+      "membership_reasons": {
+        "FIR-2024-LKO-0310": "pattern-only, confidence 97%",
+        "FIR-2024-VNS-0012": "pattern-only, confidence 97%",
+        "FIR-2024-VNS-0087": "pattern-only, confidence 97%"
+      }
+    },
+    {
+      "cluster_id": "PHYS_CL_01",
+      "domain": "physical",
+      "case_ids": [
+        "FIR-2024-GUR-0114",
+        "FIR-2024-GUR-0121",
+        "FIR-2024-GUR-0126",
+        "FIR-2024-LUC-0128",
+        "FIR-2024-VAR-0137"
+      ],
+      "size": 5,
+      "confidence": 0.8704,
+      "status": "Named Syndicate",
+      "is_syndicate": true,
+      "has_planted": false,
+      "membership_reasons": {
+        "FIR-2024-GUR-0114": "pattern-only, confidence 87%",
+        "FIR-2024-GUR-0121": "pattern-only, confidence 87%",
+        "FIR-2024-GUR-0126": "pattern-only, confidence 87%",
+        "FIR-2024-LUC-0128": "pattern-only, confidence 87%",
+        "FIR-2024-VAR-0137": "pattern-only, confidence 87%"
+      }
+    },
+    {
+      "cluster_id": "PHYS_CL_02",
+      "domain": "physical",
+      "case_ids": [
+        "FIR-2024-GUR-0116",
+        "FIR-2024-GUR-0132",
+        "FIR-2024-GUR-0133",
+        "FIR-2024-LUC-0140",
+        "FIR-2024-VAR-0129"
+      ],
+      "size": 5,
+      "confidence": 0.846,
+      "status": "Named Syndicate",
+      "is_syndicate": true,
+      "has_planted": false,
+      "membership_reasons": {
+        "FIR-2024-GUR-0116": "pattern-only, confidence 84%",
+        "FIR-2024-GUR-0132": "pattern-only, confidence 84%",
+        "FIR-2024-GUR-0133": "pattern-only, confidence 84%",
+        "FIR-2024-LUC-0140": "pattern-only, confidence 84%",
+        "FIR-2024-VAR-0129": "pattern-only, confidence 84%"
+      }
+    },
+    {
+      "cluster_id": "PHYS_CL_03",
+      "domain": "physical",
+      "case_ids": [
+        "FIR-2024-GUR-0113",
+        "FIR-2024-VAR-0108",
+        "FIR-2024-VAR-0119",
+        "FIR-2024-VAR-0144"
+      ],
+      "size": 4,
+      "confidence": 0.6222,
+      "status": "Named Syndicate",
+      "is_syndicate": true,
+      "has_planted": false,
+      "membership_reasons": {
+        "FIR-2024-GUR-0113": "pattern-only, confidence 62%",
+        "FIR-2024-VAR-0108": "pattern-only, confidence 62%",
+        "FIR-2024-VAR-0119": "pattern-only, confidence 62%",
+        "FIR-2024-VAR-0144": "pattern-only, confidence 62%"
+      }
+    },
+    {
+      "cluster_id": "PHYS_CL_04",
+      "domain": "physical",
+      "case_ids": [
+        "FIR-2024-GUR-0106",
+        "FIR-2024-VAR-0104",
+        "FIR-2024-VAR-0112"
+      ],
+      "size": 3,
+      "confidence": 0.7443,
+      "status": "Named Syndicate",
+      "is_syndicate": true,
+      "has_planted": false,
+      "membership_reasons": {
+        "FIR-2024-GUR-0106": "pattern-only, confidence 74%",
+        "FIR-2024-VAR-0104": "pattern-only, confidence 74%",
+        "FIR-2024-VAR-0112": "pattern-only, confidence 74%"
+      }
+    },
+    {
+      "cluster_id": "PHYS_CL_05",
+      "domain": "physical",
+      "case_ids": [
+        "FIR-2024-LUC-0105",
+        "FIR-2024-LUC-0118",
+        "FIR-2024-LUC-0122"
+      ],
+      "size": 3,
+      "confidence": 0.7168,
+      "status": "Named Syndicate",
+      "is_syndicate": true,
+      "has_planted": false,
+      "membership_reasons": {
+        "FIR-2024-LUC-0105": "pattern-only, confidence 71%",
+        "FIR-2024-LUC-0118": "pattern-only, confidence 71%",
+        "FIR-2024-LUC-0122": "pattern-only, confidence 71%"
+      }
+    },
+    {
+      "cluster_id": "PHYS_CL_06",
+      "domain": "physical",
+      "case_ids": [
+        "FIR-2024-GUR-0125",
+        "FIR-2024-GUR-0138",
+        "FIR-2024-GUR-0142"
+      ],
+      "size": 3,
+      "confidence": 0.7167,
+      "status": "Named Syndicate",
+      "is_syndicate": true,
+      "has_planted": false,
+      "membership_reasons": {
+        "FIR-2024-GUR-0125": "pattern-only, confidence 71%",
+        "FIR-2024-GUR-0138": "pattern-only, confidence 71%",
+        "FIR-2024-GUR-0142": "pattern-only, confidence 71%"
+      }
+    },
+    {
+      "cluster_id": "PHYS_CL_07",
+      "domain": "physical",
+      "case_ids": [
+        "FIR-2024-LUC-0103",
+        "FIR-2024-LUC-0115"
+      ],
+      "size": 2,
+      "confidence": 0.4621,
+      "status": "Weak pattern needing manual review",
+      "is_syndicate": false,
+      "has_planted": false,
+      "membership_reasons": {
+        "FIR-2024-LUC-0103": "pattern-only, confidence 46%",
+        "FIR-2024-LUC-0115": "pattern-only, confidence 46%"
+      }
+    },
+    {
+      "cluster_id": "PHYS_CL_08",
+      "domain": "physical",
+      "case_ids": [
+        "FIR-2024-VAR-0127",
+        "FIR-2024-VAR-0139"
+      ],
+      "size": 2,
+      "confidence": 0.4608,
+      "status": "Weak pattern needing manual review",
+      "is_syndicate": false,
+      "has_planted": false,
+      "membership_reasons": {
+        "FIR-2024-VAR-0127": "pattern-only, confidence 46%",
+        "FIR-2024-VAR-0139": "pattern-only, confidence 46%"
+      }
+    }
+  ],
+  "cross_domain_links": [
+    {
+      "case_id_cyber": "CYBER-2024-GGM-0451",
+      "case_id_physical": "FIR-2024-VNS-0012",
+      "shared_identifiers": [
+        "+919811122334",
+        "quickcash99@okhdfcbank"
+      ],
+      "shared_identifiers_count": 2,
+      "confidence": 0.95,
+      "evidence_summary": "Shared hard identifiers across domains: +919811122334, quickcash99@okhdfcbank",
+      "cyber_cluster_id": "CYB_CL_00",
+      "physical_cluster_id": "PHYS_CL_00"
+    },
+    {
+      "case_id_cyber": "CYBER-2024-GGM-0451",
+      "case_id_physical": "FIR-2024-VNS-0087",
+      "shared_identifiers": [
+        "quickcash99@okhdfcbank"
+      ],
+      "shared_identifiers_count": 1,
+      "confidence": 0.85,
+      "evidence_summary": "Shared hard identifiers across domains: quickcash99@okhdfcbank",
+      "cyber_cluster_id": "CYB_CL_00",
+      "physical_cluster_id": "PHYS_CL_00"
+    },
+    {
+      "case_id_cyber": "CYBER-2024-VNS-0198",
+      "case_id_physical": "FIR-2024-VNS-0012",
+      "shared_identifiers": [
+        "+919811122334",
+        "quickcash99@okhdfcbank"
+      ],
+      "shared_identifiers_count": 2,
+      "confidence": 0.95,
+      "evidence_summary": "Shared hard identifiers across domains: +919811122334, quickcash99@okhdfcbank",
+      "cyber_cluster_id": "CYB_CL_00",
+      "physical_cluster_id": "PHYS_CL_00"
+    },
+    {
+      "case_id_cyber": "CYBER-2024-VNS-0198",
+      "case_id_physical": "FIR-2024-VNS-0087",
+      "shared_identifiers": [
+        "quickcash99@okhdfcbank"
+      ],
+      "shared_identifiers_count": 1,
+      "confidence": 0.85,
+      "evidence_summary": "Shared hard identifiers across domains: quickcash99@okhdfcbank",
+      "cyber_cluster_id": "CYB_CL_00",
+      "physical_cluster_id": "PHYS_CL_00"
+    }
+  ]
+}

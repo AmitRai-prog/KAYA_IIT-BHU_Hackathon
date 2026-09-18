@@ -218,6 +218,17 @@ def generate_dataset():
         "city": "Lucknow",
         "flagged_role": "UNFLAGGED"
     })
+    people.append({
+        "person_id": "PER_099_SUNIL_V",
+        "name": "Sunil Verma",
+        "canonical_name": "Sunil Verma",
+        "aliases": json.dumps(["Sunil V", "Vermaji"]),
+        "age": 31,
+        "gender": "M",
+        "address": "Sector 29, Gurugram",
+        "city": "Gurugram",
+        "flagged_role": "UNFLAGGED"
+    })
 
     # Additional generic persons
     for i in range(5, 120):

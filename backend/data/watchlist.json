@@ -1,0 +1,10 @@
+[
+  {
+    "entity_id": "PER_001_VIKRAM",
+    "entity_type": "Person",
+    "canonical_name": "Vikram Sharma",
+    "risk_score": 96.25,
+    "notes": "Flagged by investigator",
+    "added_at": "2026-09-18T10:44:50.070103"
+  }
+]

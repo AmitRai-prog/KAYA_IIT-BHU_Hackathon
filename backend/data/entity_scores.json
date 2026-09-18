@@ -1,0 +1,5014 @@
+{
+  "PER_001_VIKRAM": {
+    "person_id": "PER_001_VIKRAM",
+    "canonical_name": "Vikram Sharma",
+    "kingpin_score": 100.0,
+    "risk_score": 96.25,
+    "sub_scores": {
+      "network_risk": 100.0,
+      "txn_risk": 100.0,
+      "mo_risk": 98.75,
+      "behavior_risk": 65.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #135 (18 member nodes)",
+      "Connected to 12 direct network entities (accounts, phones, vehicles, cases)",
+      "High network flow influence (PageRank: 0.00989, 100.0% of network max)",
+      "Critical structural bridge/broker across disparate crime clusters (Betweenness: 0.00827)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 100.0/100 (12 direct graph connections across crime infrastructure)",
+      "Anomalous financial velocity: Total transacted volume Rs. 330,000 across 5 transfers (peak single transfer Rs. 150,000 is +6.27 sigma above population baseline)",
+      "Rapid capital layering detected: Outbound transfer executed within 17.0 min of fund receipt",
+      "Bidirectional transit conduit: Acts as intermediary both receiving and dispatching funds linked to syndicate accounts",
+      "Present in 5 cases associated with Major Modus Operandi Syndicate (Max pairwise MO similarity: 0.950)",
+      "Involved in multi-jurisdictional crime series spanning physical robberies and cyber extortion across state borders",
+      "Operates unregistered burner cellular device (+919811122334) linked to extortion calls",
+      "High call frequency (3 logged CDR interactions) coincident with incident timelines"
+    ],
+    "metrics": {
+      "degree": 12,
+      "pagerank": 0.009894,
+      "betweenness": 0.008272,
+      "is_community_leader": true,
+      "community_id": 135,
+      "mo_linked_cases": 5,
+      "total_transacted_volume": 330000.0,
+      "max_single_txn": 150000.0,
+      "txn_z_score": 6.27
+    }
+  },
+  "PER_002_SUNIL": {
+    "person_id": "PER_002_SUNIL",
+    "canonical_name": "Sunil Kumar",
+    "kingpin_score": 7.55,
+    "risk_score": 38.4,
+    "sub_scores": {
+      "network_risk": 7.55,
+      "txn_risk": 55.44,
+      "mo_risk": 93.75,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Connected to 2 direct network entities (accounts, phones, vehicles, cases)"
+    ],
+    "evidence_bullets": [
+      "Anomalous financial velocity: Total transacted volume Rs. 130,000 across 2 transfers (peak single transfer Rs. 80,000 is +2.68 sigma above population baseline)",
+      "Bidirectional transit conduit: Acts as intermediary both receiving and dispatching funds linked to syndicate accounts",
+      "Present in 4 cases associated with Major Modus Operandi Syndicate (Max pairwise MO similarity: 0.950)",
+      "Involved in multi-jurisdictional crime series spanning physical robberies and cyber extortion across state borders"
+    ],
+    "metrics": {
+      "degree": 2,
+      "pagerank": 0.001867,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 135,
+      "mo_linked_cases": 4,
+      "total_transacted_volume": 130000.0,
+      "max_single_txn": 80000.0,
+      "txn_z_score": 2.68
+    }
+  },
+  "PER_003_RAFIQ": {
+    "person_id": "PER_003_RAFIQ",
+    "canonical_name": "Rafiq Ahmed",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 0,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_004_RAJESH": {
+    "person_id": "PER_004_RAJESH",
+    "canonical_name": "Rajesh K. Verma",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 1,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_099_SUNIL_V": {
+    "person_id": "PER_099_SUNIL_V",
+    "canonical_name": "Sunil Verma",
+    "kingpin_score": 30.41,
+    "risk_score": 12.16,
+    "sub_scores": {
+      "network_risk": 30.41,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #247 (3 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00257, 26.0% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 30.4/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.002574,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 247,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_005": {
+    "person_id": "PER_005",
+    "canonical_name": "Isaac Bakshi",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 2,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_006": {
+    "person_id": "PER_006",
+    "canonical_name": "Udant Dewan",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 3,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_007": {
+    "person_id": "PER_007",
+    "canonical_name": "Pahal Balay",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 4,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_008": {
+    "person_id": "PER_008",
+    "canonical_name": "Tejas Kaul",
+    "kingpin_score": 27.43,
+    "risk_score": 18.4,
+    "sub_scores": {
+      "network_risk": 27.43,
+      "txn_risk": 0.0,
+      "mo_risk": 37.14,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #259 (9 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)"
+    ],
+    "evidence_bullets": [
+      "Linked to 1 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.001837,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 259,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_009": {
+    "person_id": "PER_009",
+    "canonical_name": "Rushil Saini",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 5,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_010": {
+    "person_id": "PER_010",
+    "canonical_name": "Arunima Ahuja",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 6,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_011": {
+    "person_id": "PER_011",
+    "canonical_name": "Harini Mall",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 7,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_012": {
+    "person_id": "PER_012",
+    "canonical_name": "Gayathri Chaudry",
+    "kingpin_score": 30.41,
+    "risk_score": 12.16,
+    "sub_scores": {
+      "network_risk": 30.41,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #249 (3 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00257, 26.0% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 30.4/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.002574,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 249,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_013": {
+    "person_id": "PER_013",
+    "canonical_name": "Gunbir Parmer",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 8,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_014": {
+    "person_id": "PER_014",
+    "canonical_name": "Caleb Sharaf",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 9,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_015": {
+    "person_id": "PER_015",
+    "canonical_name": "Kritika Brar",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 10,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_016": {
+    "person_id": "PER_016",
+    "canonical_name": "Janaki Handa",
+    "kingpin_score": 33.49,
+    "risk_score": 13.4,
+    "sub_scores": {
+      "network_risk": 33.49,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #11 (2 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00334, 33.7% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 33.5/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.003336,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 11,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_017": {
+    "person_id": "PER_017",
+    "canonical_name": "Vedant Mann",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 12,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_018": {
+    "person_id": "PER_018",
+    "canonical_name": "Harrison Rai",
+    "kingpin_score": 7.04,
+    "risk_score": 10.57,
+    "sub_scores": {
+      "network_risk": 7.04,
+      "txn_risk": 0.0,
+      "mo_risk": 38.75,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)"
+    ],
+    "evidence_bullets": [
+      "Linked to 1 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.001742,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 259,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_019": {
+    "person_id": "PER_019",
+    "canonical_name": "Janya Gaba",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 13,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_020": {
+    "person_id": "PER_020",
+    "canonical_name": "Shaurya Loke",
+    "kingpin_score": 7.48,
+    "risk_score": 10.36,
+    "sub_scores": {
+      "network_risk": 7.48,
+      "txn_risk": 0.0,
+      "mo_risk": 36.85,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)"
+    ],
+    "evidence_bullets": [
+      "Linked to 1 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.001849,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 259,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_021": {
+    "person_id": "PER_021",
+    "canonical_name": "Yash Gade",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 14,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_022": {
+    "person_id": "PER_022",
+    "canonical_name": "Anamika Kanda",
+    "kingpin_score": 6.96,
+    "risk_score": 10.53,
+    "sub_scores": {
+      "network_risk": 6.96,
+      "txn_risk": 0.0,
+      "mo_risk": 38.75,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)"
+    ],
+    "evidence_bullets": [
+      "Linked to 1 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.001722,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 223,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_023": {
+    "person_id": "PER_023",
+    "canonical_name": "Veer Balay",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 15,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_024": {
+    "person_id": "PER_024",
+    "canonical_name": "Amrita Bhatti",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 16,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_025": {
+    "person_id": "PER_025",
+    "canonical_name": "Simon Tata",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 17,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_026": {
+    "person_id": "PER_026",
+    "canonical_name": "Luke Lanka",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 18,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_027": {
+    "person_id": "PER_027",
+    "canonical_name": "Adya Sangha",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 19,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_028": {
+    "person_id": "PER_028",
+    "canonical_name": "Janaki Kanda",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 20,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_029": {
+    "person_id": "PER_029",
+    "canonical_name": "Wakeeta Chand",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 21,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_030": {
+    "person_id": "PER_030",
+    "canonical_name": "Michael Dutta",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 22,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_031": {
+    "person_id": "PER_031",
+    "canonical_name": "Lekha Raj",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 23,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_032": {
+    "person_id": "PER_032",
+    "canonical_name": "Zayan Apte",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 24,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_033": {
+    "person_id": "PER_033",
+    "canonical_name": "Amara Oak",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 25,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_034": {
+    "person_id": "PER_034",
+    "canonical_name": "Radhika Dugar",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 26,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_035": {
+    "person_id": "PER_035",
+    "canonical_name": "Adya Tella",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 27,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_036": {
+    "person_id": "PER_036",
+    "canonical_name": "Hitesh Misra",
+    "kingpin_score": 33.49,
+    "risk_score": 13.4,
+    "sub_scores": {
+      "network_risk": 33.49,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #250 (2 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00334, 33.7% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 33.5/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.003336,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 250,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_037": {
+    "person_id": "PER_037",
+    "canonical_name": "Michael Prakash",
+    "kingpin_score": 8.63,
+    "risk_score": 10.31,
+    "sub_scores": {
+      "network_risk": 8.63,
+      "txn_risk": 0.0,
+      "mo_risk": 34.31,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00214, 21.6% of network max)"
+    ],
+    "evidence_bullets": [
+      "Linked to 1 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.002135,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 256,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_038": {
+    "person_id": "PER_038",
+    "canonical_name": "Aadi Naik",
+    "kingpin_score": 33.17,
+    "risk_score": 22.02,
+    "sub_scores": {
+      "network_risk": 33.17,
+      "txn_risk": 0.0,
+      "mo_risk": 43.75,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #246 (6 member nodes)",
+      "Connected to 2 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00326, 32.9% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 33.2/100 (2 direct graph connections across crime infrastructure)",
+      "Linked to 2 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 2,
+      "pagerank": 0.003257,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 246,
+      "mo_linked_cases": 2,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_039": {
+    "person_id": "PER_039",
+    "canonical_name": "Isaac Patil",
+    "kingpin_score": 7.59,
+    "risk_score": 9.97,
+    "sub_scores": {
+      "network_risk": 7.59,
+      "txn_risk": 0.0,
+      "mo_risk": 34.67,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)"
+    ],
+    "evidence_bullets": [
+      "Linked to 1 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.001878,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 78,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_040": {
+    "person_id": "PER_040",
+    "canonical_name": "Dalbir Khosla",
+    "kingpin_score": 33.5,
+    "risk_score": 22.15,
+    "sub_scores": {
+      "network_risk": 33.5,
+      "txn_risk": 0.0,
+      "mo_risk": 43.75,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #256 (5 member nodes)",
+      "Connected to 2 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00334, 33.7% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 33.5/100 (2 direct graph connections across crime infrastructure)",
+      "Linked to 2 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 2,
+      "pagerank": 0.003339,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 256,
+      "mo_linked_cases": 2,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_041": {
+    "person_id": "PER_041",
+    "canonical_name": "Frederick Sunder",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 28,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_042": {
+    "person_id": "PER_042",
+    "canonical_name": "Jeremiah Dave",
+    "kingpin_score": 8.63,
+    "risk_score": 10.32,
+    "sub_scores": {
+      "network_risk": 8.63,
+      "txn_risk": 0.0,
+      "mo_risk": 34.32,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00213, 21.6% of network max)"
+    ],
+    "evidence_bullets": [
+      "Linked to 1 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.002135,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 46,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_043": {
+    "person_id": "PER_043",
+    "canonical_name": "Alka Wable",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 29,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_044": {
+    "person_id": "PER_044",
+    "canonical_name": "Siddharth Zacharia",
+    "kingpin_score": 30.41,
+    "risk_score": 12.16,
+    "sub_scores": {
+      "network_risk": 30.41,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #251 (3 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00257, 26.0% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 30.4/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.002574,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 251,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_045": {
+    "person_id": "PER_045",
+    "canonical_name": "Mohini Prakash",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 30,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_046": {
+    "person_id": "PER_046",
+    "canonical_name": "Siya Dara",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 31,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_047": {
+    "person_id": "PER_047",
+    "canonical_name": "Devansh Nigam",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 32,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_048": {
+    "person_id": "PER_048",
+    "canonical_name": "Thomas Amble",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 33,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_049": {
+    "person_id": "PER_049",
+    "canonical_name": "Veer Bir",
+    "kingpin_score": 30.41,
+    "risk_score": 12.16,
+    "sub_scores": {
+      "network_risk": 30.41,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #248 (3 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00257, 26.0% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 30.4/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.002574,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 248,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_050": {
+    "person_id": "PER_050",
+    "canonical_name": "Ekavir Varkey",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 34,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_051": {
+    "person_id": "PER_051",
+    "canonical_name": "Vedika Kala",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 35,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_052": {
+    "person_id": "PER_052",
+    "canonical_name": "Urvashi Kibe",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 36,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_053": {
+    "person_id": "PER_053",
+    "canonical_name": "Ranveer Chandra",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 37,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_054": {
+    "person_id": "PER_054",
+    "canonical_name": "Irya Sampath",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 38,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_055": {
+    "person_id": "PER_055",
+    "canonical_name": "Chatura Chaudhari",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 39,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_056": {
+    "person_id": "PER_056",
+    "canonical_name": "Harinakshi Chopra",
+    "kingpin_score": 33.49,
+    "risk_score": 13.4,
+    "sub_scores": {
+      "network_risk": 33.49,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #40 (2 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00334, 33.7% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 33.5/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.003336,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 40,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_057": {
+    "person_id": "PER_057",
+    "canonical_name": "Ranveer Yadav",
+    "kingpin_score": 33.49,
+    "risk_score": 13.4,
+    "sub_scores": {
+      "network_risk": 33.49,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #41 (2 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00334, 33.7% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 33.5/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.003336,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 41,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_058": {
+    "person_id": "PER_058",
+    "canonical_name": "Pahal Goswami",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 42,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_059": {
+    "person_id": "PER_059",
+    "canonical_name": "Zaid Borra",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 43,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_060": {
+    "person_id": "PER_060",
+    "canonical_name": "Chandresh Zachariah",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 44,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_061": {
+    "person_id": "PER_061",
+    "canonical_name": "Warjas Ganesan",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 45,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_062": {
+    "person_id": "PER_062",
+    "canonical_name": "Vasana Kala",
+    "kingpin_score": 10.12,
+    "risk_score": 10.89,
+    "sub_scores": {
+      "network_risk": 10.12,
+      "txn_risk": 0.0,
+      "mo_risk": 34.2,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00250, 25.3% of network max)"
+    ],
+    "evidence_bullets": [
+      "Linked to 1 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.002504,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 252,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_063": {
+    "person_id": "PER_063",
+    "canonical_name": "Nitesh Raghavan",
+    "kingpin_score": 33.5,
+    "risk_score": 22.15,
+    "sub_scores": {
+      "network_risk": 33.5,
+      "txn_risk": 0.0,
+      "mo_risk": 43.75,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #46 (5 member nodes)",
+      "Connected to 2 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00334, 33.7% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 33.5/100 (2 direct graph connections across crime infrastructure)",
+      "Linked to 2 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 2,
+      "pagerank": 0.003339,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 46,
+      "mo_linked_cases": 2,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_064": {
+    "person_id": "PER_064",
+    "canonical_name": "Alka Sha",
+    "kingpin_score": 6.65,
+    "risk_score": 10.41,
+    "sub_scores": {
+      "network_risk": 6.65,
+      "txn_risk": 0.0,
+      "mo_risk": 38.75,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)"
+    ],
+    "evidence_bullets": [
+      "Linked to 1 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.001646,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 78,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_065": {
+    "person_id": "PER_065",
+    "canonical_name": "Vidhi Dubey",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 47,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_066": {
+    "person_id": "PER_066",
+    "canonical_name": "Teerth Bhardwaj",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 48,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_067": {
+    "person_id": "PER_067",
+    "canonical_name": "Dipta Bhandari",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 49,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_068": {
+    "person_id": "PER_068",
+    "canonical_name": "Yadavi Wali",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 50,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_069": {
+    "person_id": "PER_069",
+    "canonical_name": "Yashoda Buch",
+    "kingpin_score": 33.49,
+    "risk_score": 13.4,
+    "sub_scores": {
+      "network_risk": 33.49,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #51 (2 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00334, 33.7% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 33.5/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.003336,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 51,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_070": {
+    "person_id": "PER_070",
+    "canonical_name": "Ekansh Keer",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 52,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_071": {
+    "person_id": "PER_071",
+    "canonical_name": "Yatin Baral",
+    "kingpin_score": 33.49,
+    "risk_score": 13.4,
+    "sub_scores": {
+      "network_risk": 33.49,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #258 (2 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00334, 33.7% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 33.5/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.003336,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 258,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_072": {
+    "person_id": "PER_072",
+    "canonical_name": "Oni Virk",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 53,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_073": {
+    "person_id": "PER_073",
+    "canonical_name": "Samarth Murthy",
+    "kingpin_score": 7.26,
+    "risk_score": 10.65,
+    "sub_scores": {
+      "network_risk": 7.26,
+      "txn_risk": 0.0,
+      "mo_risk": 38.75,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)"
+    ],
+    "evidence_bullets": [
+      "Linked to 1 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.001796,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 259,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_074": {
+    "person_id": "PER_074",
+    "canonical_name": "Meghana Deep",
+    "kingpin_score": 33.49,
+    "risk_score": 13.4,
+    "sub_scores": {
+      "network_risk": 33.49,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #254 (2 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00334, 33.7% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 33.5/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.003336,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 254,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_075": {
+    "person_id": "PER_075",
+    "canonical_name": "Diya Bora",
+    "kingpin_score": 12.03,
+    "risk_score": 13.56,
+    "sub_scores": {
+      "network_risk": 12.03,
+      "txn_risk": 0.0,
+      "mo_risk": 43.75,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Connected to 2 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00298, 30.1% of network max)"
+    ],
+    "evidence_bullets": [
+      "Linked to 2 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 2,
+      "pagerank": 0.002976,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 223,
+      "mo_linked_cases": 2,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_076": {
+    "person_id": "PER_076",
+    "canonical_name": "Harish Borah",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 54,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_077": {
+    "person_id": "PER_077",
+    "canonical_name": "Yashawini Lanka",
+    "kingpin_score": 31.5,
+    "risk_score": 21.35,
+    "sub_scores": {
+      "network_risk": 31.5,
+      "txn_risk": 0.0,
+      "mo_risk": 43.75,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #223 (11 member nodes)",
+      "Connected to 2 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00284, 28.7% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 31.5/100 (2 direct graph connections across crime infrastructure)",
+      "Linked to 2 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 2,
+      "pagerank": 0.002844,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 223,
+      "mo_linked_cases": 2,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_078": {
+    "person_id": "PER_078",
+    "canonical_name": "Ekapad Konda",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 55,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_079": {
+    "person_id": "PER_079",
+    "canonical_name": "Nakul Sarma",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 56,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_080": {
+    "person_id": "PER_080",
+    "canonical_name": "Abhiram Mistry",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 57,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_081": {
+    "person_id": "PER_081",
+    "canonical_name": "Aishani D’Alia",
+    "kingpin_score": 29.57,
+    "risk_score": 18.68,
+    "sub_scores": {
+      "network_risk": 29.57,
+      "txn_risk": 0.0,
+      "mo_risk": 34.25,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #58 (5 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00237, 23.9% of network max)"
+    ],
+    "evidence_bullets": [
+      "Linked to 1 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.002368,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 58,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_082": {
+    "person_id": "PER_082",
+    "canonical_name": "Anita Manda",
+    "kingpin_score": 33.49,
+    "risk_score": 13.4,
+    "sub_scores": {
+      "network_risk": 33.49,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #59 (2 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00334, 33.7% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 33.5/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.003336,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 59,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_083": {
+    "person_id": "PER_083",
+    "canonical_name": "Hemal Jani",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 60,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_084": {
+    "person_id": "PER_084",
+    "canonical_name": "Vrinda Krishnamurthy",
+    "kingpin_score": 33.49,
+    "risk_score": 13.4,
+    "sub_scores": {
+      "network_risk": 33.49,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #261 (2 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00334, 33.7% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 33.5/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.003336,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 261,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_085": {
+    "person_id": "PER_085",
+    "canonical_name": "Pallavi Malhotra",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 61,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_086": {
+    "person_id": "PER_086",
+    "canonical_name": "Gauri De",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 62,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_087": {
+    "person_id": "PER_087",
+    "canonical_name": "Riya Sane",
+    "kingpin_score": 30.41,
+    "risk_score": 12.16,
+    "sub_scores": {
+      "network_risk": 30.41,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #245 (3 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00257, 26.0% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 30.4/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.002574,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 245,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_088": {
+    "person_id": "PER_088",
+    "canonical_name": "Isaac Borra",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 63,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_089": {
+    "person_id": "PER_089",
+    "canonical_name": "Kala Divan",
+    "kingpin_score": 30.41,
+    "risk_score": 12.16,
+    "sub_scores": {
+      "network_risk": 30.41,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #64 (3 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00257, 26.0% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 30.4/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.002574,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 64,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_090": {
+    "person_id": "PER_090",
+    "canonical_name": "Benjamin Morar",
+    "kingpin_score": 30.41,
+    "risk_score": 12.16,
+    "sub_scores": {
+      "network_risk": 30.41,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #257 (3 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00257, 26.0% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 30.4/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.002574,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 257,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_091": {
+    "person_id": "PER_091",
+    "canonical_name": "Ishita Kade",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 65,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_092": {
+    "person_id": "PER_092",
+    "canonical_name": "Irya Ray",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 66,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_093": {
+    "person_id": "PER_093",
+    "canonical_name": "Warjas Gaba",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 67,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_094": {
+    "person_id": "PER_094",
+    "canonical_name": "Aryan Gola",
+    "kingpin_score": 30.41,
+    "risk_score": 12.16,
+    "sub_scores": {
+      "network_risk": 30.41,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #253 (3 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00257, 26.0% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 30.4/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.002574,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 253,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_095": {
+    "person_id": "PER_095",
+    "canonical_name": "Yuvraj Loke",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 68,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_096": {
+    "person_id": "PER_096",
+    "canonical_name": "Lavanya Barad",
+    "kingpin_score": 8.39,
+    "risk_score": 10.68,
+    "sub_scores": {
+      "network_risk": 8.39,
+      "txn_risk": 0.0,
+      "mo_risk": 36.61,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00208, 21.0% of network max)"
+    ],
+    "evidence_bullets": [
+      "Linked to 1 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.002075,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 246,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_097": {
+    "person_id": "PER_097",
+    "canonical_name": "Ryan Sharma",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 69,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_098": {
+    "person_id": "PER_098",
+    "canonical_name": "Vedant Kapoor",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 70,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_099": {
+    "person_id": "PER_099",
+    "canonical_name": "Mohini Narasimhan",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 71,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_100": {
+    "person_id": "PER_100",
+    "canonical_name": "Arya Panchal",
+    "kingpin_score": 33.49,
+    "risk_score": 13.4,
+    "sub_scores": {
+      "network_risk": 33.49,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #260 (2 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00334, 33.7% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 33.5/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.003336,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 260,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_101": {
+    "person_id": "PER_101",
+    "canonical_name": "Garima Bala",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 72,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_102": {
+    "person_id": "PER_102",
+    "canonical_name": "Pranav Lanka",
+    "kingpin_score": 9.27,
+    "risk_score": 10.56,
+    "sub_scores": {
+      "network_risk": 9.27,
+      "txn_risk": 0.0,
+      "mo_risk": 34.25,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00229, 23.2% of network max)"
+    ],
+    "evidence_bullets": [
+      "Linked to 1 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.002293,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 58,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_103": {
+    "person_id": "PER_103",
+    "canonical_name": "Radha Pai",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 73,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_104": {
+    "person_id": "PER_104",
+    "canonical_name": "Yasti D’Alia",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 74,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_105": {
+    "person_id": "PER_105",
+    "canonical_name": "Aachal Basu",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 75,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_106": {
+    "person_id": "PER_106",
+    "canonical_name": "Zinal Yohannan",
+    "kingpin_score": 30.12,
+    "risk_score": 18.89,
+    "sub_scores": {
+      "network_risk": 30.12,
+      "txn_risk": 0.0,
+      "mo_risk": 34.2,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #252 (4 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00250, 25.3% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 30.1/100 (1 direct graph connections across crime infrastructure)",
+      "Linked to 1 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.002504,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 252,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_107": {
+    "person_id": "PER_107",
+    "canonical_name": "Raagini Boase",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 76,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_108": {
+    "person_id": "PER_108",
+    "canonical_name": "Jeet Mital",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 77,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_109": {
+    "person_id": "PER_109",
+    "canonical_name": "Nilima Narain",
+    "kingpin_score": 34.51,
+    "risk_score": 23.55,
+    "sub_scores": {
+      "network_risk": 34.51,
+      "txn_risk": 0.0,
+      "mo_risk": 48.75,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #78 (11 member nodes)",
+      "Connected to 3 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00359, 36.3% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 34.5/100 (3 direct graph connections across crime infrastructure)",
+      "Linked to 3 cases sharing verified Modus Operandi linkages"
+    ],
+    "metrics": {
+      "degree": 3,
+      "pagerank": 0.003589,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 78,
+      "mo_linked_cases": 3,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_110": {
+    "person_id": "PER_110",
+    "canonical_name": "Joshua Handa",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 79,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_111": {
+    "person_id": "PER_111",
+    "canonical_name": "Owen Mitra",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 80,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_112": {
+    "person_id": "PER_112",
+    "canonical_name": "Daksha Mangat",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 81,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_113": {
+    "person_id": "PER_113",
+    "canonical_name": "Ekanta Shroff",
+    "kingpin_score": 33.49,
+    "risk_score": 13.4,
+    "sub_scores": {
+      "network_risk": 33.49,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #82 (2 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00334, 33.7% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 33.5/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.003336,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 82,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_114": {
+    "person_id": "PER_114",
+    "canonical_name": "Tanay Vaidya",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 83,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_115": {
+    "person_id": "PER_115",
+    "canonical_name": "Frado Mander",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 84,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_116": {
+    "person_id": "PER_116",
+    "canonical_name": "Girik Keer",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 85,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_117": {
+    "person_id": "PER_117",
+    "canonical_name": "Rushil Din",
+    "kingpin_score": 33.49,
+    "risk_score": 13.4,
+    "sub_scores": {
+      "network_risk": 33.49,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Identified as community leader in network cluster #255 (2 member nodes)",
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)",
+      "Moderate network flow influence (PageRank: 0.00334, 33.7% of network max)"
+    ],
+    "evidence_bullets": [
+      "Network Centrality Lead: Kingpin score 33.5/100 (1 direct graph connections across crime infrastructure)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.003336,
+      "betweenness": 0.0,
+      "is_community_leader": true,
+      "community_id": 255,
+      "mo_linked_cases": 1,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_118": {
+    "person_id": "PER_118",
+    "canonical_name": "Yash Soman",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 86,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "PER_119": {
+    "person_id": "PER_119",
+    "canonical_name": "Tamanna Sachdeva",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 87,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_1bdd5b5b92": {
+    "person_id": "ENT_PER_1bdd5b5b92",
+    "canonical_name": "Victim",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 88,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_4a5a410c1a": {
+    "person_id": "ENT_PER_4a5a410c1a",
+    "canonical_name": "OTP Stealer",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 89,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_929d1bfbcf": {
+    "person_id": "ENT_PER_929d1bfbcf",
+    "canonical_name": "Mule Accounts",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 90,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_1f21f804fa": {
+    "person_id": "ENT_PER_1f21f804fa",
+    "canonical_name": "False Pretenses",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 91,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_7480bfca42": {
+    "person_id": "ENT_PER_7480bfca42",
+    "canonical_name": "Vikram Sharma",
+    "kingpin_score": 5.15,
+    "risk_score": 18.81,
+    "sub_scores": {
+      "network_risk": 5.15,
+      "txn_risk": 0.0,
+      "mo_risk": 83.75,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)"
+    ],
+    "evidence_bullets": [
+      "Present in 2 cases associated with Major Modus Operandi Syndicate (Max pairwise MO similarity: 0.950)",
+      "Involved in multi-jurisdictional crime series spanning physical robberies and cyber extortion across state borders"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.001273,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 135,
+      "mo_linked_cases": 2,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_42c87232d0": {
+    "person_id": "ENT_PER_42c87232d0",
+    "canonical_name": "Nilima Narain",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 92,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_86d2105173": {
+    "person_id": "ENT_PER_86d2105173",
+    "canonical_name": "Complainant Shri Rakesh Pandey",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 93,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_d25f5d5e1d": {
+    "person_id": "ENT_PER_d25f5d5e1d",
+    "canonical_name": "Nitesh Raghavan",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 94,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_790daffe6a": {
+    "person_id": "ENT_PER_790daffe6a",
+    "canonical_name": "Aadi Naik",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 95,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_1dbff3b057": {
+    "person_id": "ENT_PER_1dbff3b057",
+    "canonical_name": "Diya Bora",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 96,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_6fec4a2e94": {
+    "person_id": "ENT_PER_6fec4a2e94",
+    "canonical_name": "Dalbir Khosla",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 97,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_8dc66fcb3d": {
+    "person_id": "ENT_PER_8dc66fcb3d",
+    "canonical_name": "Yashawini Lanka",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 98,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_cf2f05b272": {
+    "person_id": "ENT_PER_cf2f05b272",
+    "canonical_name": "Md. Rafique Ahmed",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 99,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_32aba2e727": {
+    "person_id": "ENT_PER_32aba2e727",
+    "canonical_name": "Ananya Sen",
+    "kingpin_score": 4.86,
+    "risk_score": 22.94,
+    "sub_scores": {
+      "network_risk": 4.86,
+      "txn_risk": 70.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)"
+    ],
+    "evidence_bullets": [
+      "Anomalous financial velocity: Total transacted volume Rs. 150,000 across 1 transfers (peak single transfer Rs. 150,000 is +6.27 sigma above population baseline)",
+      "Directly routed funds to/from primary syndicate beneficiary VPA (quickcash99@okhdfcbank)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.001201,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 135,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 150000.0,
+      "max_single_txn": 150000.0,
+      "txn_z_score": 6.27
+    }
+  },
+  "ENT_PER_c04f5b279a": {
+    "person_id": "ENT_PER_c04f5b279a",
+    "canonical_name": "Meena Agrawal",
+    "kingpin_score": 4.86,
+    "risk_score": 7.19,
+    "sub_scores": {
+      "network_risk": 4.86,
+      "txn_risk": 17.5,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Connected to 1 direct network entities (accounts, phones, vehicles, cases)"
+    ],
+    "evidence_bullets": [
+      "Directly routed funds to/from primary syndicate beneficiary VPA (quickcash99@okhdfcbank)"
+    ],
+    "metrics": {
+      "degree": 1,
+      "pagerank": 0.001201,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 135,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 25000.0,
+      "max_single_txn": 25000.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_83f287edbf": {
+    "person_id": "ENT_PER_83f287edbf",
+    "canonical_name": "Sigra Varanasi",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 100,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_07e7bae0e4": {
+    "person_id": "ENT_PER_07e7bae0e4",
+    "canonical_name": "Harinakshi Chopra",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 101,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_12fe3dc1f3": {
+    "person_id": "ENT_PER_12fe3dc1f3",
+    "canonical_name": "Riya Sane",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 102,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_a241fa5682": {
+    "person_id": "ENT_PER_a241fa5682",
+    "canonical_name": "Pranav Lanka",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 103,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_a7f5d9b306": {
+    "person_id": "ENT_PER_a7f5d9b306",
+    "canonical_name": "Lavanya Barad",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 104,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_bb815ad522": {
+    "person_id": "ENT_PER_bb815ad522",
+    "canonical_name": "Janaki Handa",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 105,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_51a05b1ac8": {
+    "person_id": "ENT_PER_51a05b1ac8",
+    "canonical_name": "Harrison Rai",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 106,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_f08ad480d5": {
+    "person_id": "ENT_PER_f08ad480d5",
+    "canonical_name": "Sunil Verma",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 107,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_203208acd0": {
+    "person_id": "ENT_PER_203208acd0",
+    "canonical_name": "Veer Bir",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 108,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_07ec953418": {
+    "person_id": "ENT_PER_07ec953418",
+    "canonical_name": "Gayathri Chaudry",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 109,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_708d2d7bf9": {
+    "person_id": "ENT_PER_708d2d7bf9",
+    "canonical_name": "Samarth Murthy",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 110,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_a68a5ca33e": {
+    "person_id": "ENT_PER_a68a5ca33e",
+    "canonical_name": "Isaac Patil",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 111,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_4237a01e08": {
+    "person_id": "ENT_PER_4237a01e08",
+    "canonical_name": "Aishani D’Alia",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 112,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_2aab91fce7": {
+    "person_id": "ENT_PER_2aab91fce7",
+    "canonical_name": "Kala Divan",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 113,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_3910f9a21a": {
+    "person_id": "ENT_PER_3910f9a21a",
+    "canonical_name": "Shaurya Loke",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 114,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_cd3bf9a1e1": {
+    "person_id": "ENT_PER_cd3bf9a1e1",
+    "canonical_name": "Hitesh Misra",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 115,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_4b15bb1d90": {
+    "person_id": "ENT_PER_4b15bb1d90",
+    "canonical_name": "Jeremiah Dave",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 116,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_a7bd30e568": {
+    "person_id": "ENT_PER_a7bd30e568",
+    "canonical_name": "Siddharth Zacharia",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 117,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_fac7e4a9b8": {
+    "person_id": "ENT_PER_fac7e4a9b8",
+    "canonical_name": "Yashoda Buch",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 118,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_57f2a0d00d": {
+    "person_id": "ENT_PER_57f2a0d00d",
+    "canonical_name": "Zinal Yohannan",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 119,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_43daea02fb": {
+    "person_id": "ENT_PER_43daea02fb",
+    "canonical_name": "Alka Sha",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 120,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_060c126da0": {
+    "person_id": "ENT_PER_060c126da0",
+    "canonical_name": "Anamika Kanda",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 121,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_27c60dd6d1": {
+    "person_id": "ENT_PER_27c60dd6d1",
+    "canonical_name": "Aryan Gola",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 122,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_ef2ef32f38": {
+    "person_id": "ENT_PER_ef2ef32f38",
+    "canonical_name": "Anita Manda",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 123,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_10242008e1": {
+    "person_id": "ENT_PER_10242008e1",
+    "canonical_name": "Meghana Deep",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 124,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_c46353045b": {
+    "person_id": "ENT_PER_c46353045b",
+    "canonical_name": "Ranveer Yadav",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 125,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_b633f6c96a": {
+    "person_id": "ENT_PER_b633f6c96a",
+    "canonical_name": "Rushil Din",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 126,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_255c955fac": {
+    "person_id": "ENT_PER_255c955fac",
+    "canonical_name": "Michael Prakash",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 127,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_74f7843ca8": {
+    "person_id": "ENT_PER_74f7843ca8",
+    "canonical_name": "Vasana Kala",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 128,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_908aff90e1": {
+    "person_id": "ENT_PER_908aff90e1",
+    "canonical_name": "Benjamin Morar",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 129,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_8533b126b8": {
+    "person_id": "ENT_PER_8533b126b8",
+    "canonical_name": "Yatin Baral",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 130,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_9bafe41fe9": {
+    "person_id": "ENT_PER_9bafe41fe9",
+    "canonical_name": "Kaul",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 131,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_7b510ee8fc": {
+    "person_id": "ENT_PER_7b510ee8fc",
+    "canonical_name": "Arya Panchal",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 132,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_24a2841479": {
+    "person_id": "ENT_PER_24a2841479",
+    "canonical_name": "Vrinda Krishnamurthy",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 133,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  },
+  "ENT_PER_203cbe4d94": {
+    "person_id": "ENT_PER_203cbe4d94",
+    "canonical_name": "Ekanta Shroff",
+    "kingpin_score": 0.0,
+    "risk_score": 0.0,
+    "sub_scores": {
+      "network_risk": 0.0,
+      "txn_risk": 0.0,
+      "mo_risk": 0.0,
+      "behavior_risk": 0.0
+    },
+    "reasons": [
+      "Isolated entity with no recorded connections in the knowledge graph"
+    ],
+    "evidence_bullets": [
+      "No anomalous network, financial, or behavioral indicators detected"
+    ],
+    "metrics": {
+      "degree": 0,
+      "pagerank": 0.0005,
+      "betweenness": 0.0,
+      "is_community_leader": false,
+      "community_id": 134,
+      "mo_linked_cases": 0,
+      "total_transacted_volume": 0.0,
+      "max_single_txn": 0.0,
+      "txn_z_score": 0.0
+    }
+  }
+}

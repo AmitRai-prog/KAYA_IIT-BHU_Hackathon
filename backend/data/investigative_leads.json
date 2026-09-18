@@ -1,0 +1,211 @@
+[
+  {
+    "cluster_id": 0,
+    "case_ids": [
+      "CYBER-2024-GGM-0451",
+      "CYBER-2024-VNS-0198",
+      "FIR-2024-LKO-0310",
+      "FIR-2024-VNS-0012",
+      "FIR-2024-VNS-0087"
+    ],
+    "confidence": 95.0,
+    "bridged_confidence": 0.95,
+    "cyber_cluster_confidence": 0.97,
+    "physical_cluster_confidence": 0.97,
+    "cross_domain_link_confidence": 0.95,
+    "lead_type": "bridged_syndicate",
+    "cyber_cluster_id": "CYB_CL_00",
+    "physical_cluster_id": "PHYS_CL_00",
+    "evidence": [
+      "Level 2 Cross-Domain Bridge: Linked cyber cluster 'CYB_CL_00' (conf: 97.00%) and physical cluster 'PHYS_CL_00' (conf: 97.00%) via 2 shared hard identifiers (+919811122334, quickcash99@okhdfcbank) [Bridge Confidence: 95.00%]",
+      "Weakest-Link Composite Confidence: 95.00% = min(Cyber: 97.00%, Physical: 97.00%, Bridge: 95.00%)",
+      "Shared Financial Instrument: UPI VPA 'quickcash99@okhdfcbank' appears in 4 of 5 cluster cases (CYBER-2024-GGM-0451, CYBER-2024-VNS-0198, FIR-2024-VNS-0012, FIR-2024-VNS-0087)",
+      "Shared Telecom Infrastructure: Phone '+919811122334' active across 3 cluster cases (CYBER-2024-GGM-0451, CYBER-2024-VNS-0198, FIR-2024-VNS-0012)",
+      "Shared Operative / Controller: 'PER_001_VIKRAM' identified across 3 cluster cases (FIR-2024-LKO-0310, FIR-2024-VNS-0012, FIR-2024-VNS-0087)",
+      "Shared Getaway Vehicle: Registration 'UP65AB1234' recorded in 2 cluster cases (FIR-2024-LKO-0310, FIR-2024-VNS-0012)",
+      "Multi-Jurisdictional Cross-Boundary Operation: Encompasses both cyber, physical cases across Gurugram, Lucknow, Varanasi",
+      "High-Risk Operatives Involved: Vikram Sharma (Risk Score: 96.2); Sunil Kumar (Risk Score: 38.4)"
+    ],
+    "description": "High-priority syndicated crime series spanning 5 cases across Gurugram, Lucknow, Varanasi. Links physical extortion and violent street robbery in Varanasi & Lucknow with deceptive cyber extortion calls in Gurugram through common digital payment VPAs, burner cellular lines, and getaway vehicles."
+  },
+  {
+    "cluster_id": 1,
+    "case_ids": [
+      "FIR-2024-GUR-0114",
+      "FIR-2024-GUR-0121",
+      "FIR-2024-GUR-0126",
+      "FIR-2024-LUC-0128",
+      "FIR-2024-VAR-0137"
+    ],
+    "confidence": 87.04,
+    "bridged_confidence": null,
+    "cyber_cluster_confidence": null,
+    "physical_cluster_confidence": null,
+    "cross_domain_link_confidence": null,
+    "lead_type": "single_domain",
+    "original_cluster_id": "PHYS_CL_01",
+    "domain": "physical",
+    "evidence": [
+      "Shared Operative / Controller: 'PER_109' identified across 3 cluster cases (FIR-2024-GUR-0121, FIR-2024-GUR-0126, FIR-2024-VAR-0137)",
+      "Shared Getaway Vehicle: Registration 'HR26JK7947' recorded in 2 cluster cases (FIR-2024-GUR-0121, FIR-2024-LUC-0128)",
+      "Multi-Jurisdictional Cross-Boundary Operation: Encompasses both physical cases across Gurugram, Lucknow, Varanasi"
+    ],
+    "description": "Localized Modus Operandi cluster #1 (physical) comprising 5 cases in Gurugram, Lucknow, Varanasi sharing verified execution patterns."
+  },
+  {
+    "cluster_id": 2,
+    "case_ids": [
+      "FIR-2024-GUR-0116",
+      "FIR-2024-GUR-0132",
+      "FIR-2024-GUR-0133",
+      "FIR-2024-LUC-0140",
+      "FIR-2024-VAR-0129"
+    ],
+    "confidence": 84.6,
+    "bridged_confidence": null,
+    "cyber_cluster_confidence": null,
+    "physical_cluster_confidence": null,
+    "cross_domain_link_confidence": null,
+    "lead_type": "single_domain",
+    "original_cluster_id": "PHYS_CL_02",
+    "domain": "physical",
+    "evidence": [
+      "Shared Operative / Controller: 'PER_075' identified across 2 cluster cases (FIR-2024-GUR-0116, FIR-2024-GUR-0133)",
+      "Shared Operative / Controller: 'PER_077' identified across 2 cluster cases (FIR-2024-GUR-0132, FIR-2024-LUC-0140)",
+      "Shared Getaway Vehicle: Registration 'UP65EF2695' recorded in 2 cluster cases (FIR-2024-GUR-0132, FIR-2024-VAR-0129)",
+      "Multi-Jurisdictional Cross-Boundary Operation: Encompasses both physical cases across Gurugram, Lucknow, Varanasi"
+    ],
+    "description": "Localized Modus Operandi cluster #2 (physical) comprising 5 cases in Gurugram, Lucknow, Varanasi sharing verified execution patterns."
+  },
+  {
+    "cluster_id": 4,
+    "case_ids": [
+      "FIR-2024-GUR-0106",
+      "FIR-2024-VAR-0104",
+      "FIR-2024-VAR-0112"
+    ],
+    "confidence": 74.43,
+    "bridged_confidence": null,
+    "cyber_cluster_confidence": null,
+    "physical_cluster_confidence": null,
+    "cross_domain_link_confidence": null,
+    "lead_type": "single_domain",
+    "original_cluster_id": "PHYS_CL_04",
+    "domain": "physical",
+    "evidence": [
+      "Shared Operative / Controller: 'PER_038' identified across 2 cluster cases (FIR-2024-GUR-0106, FIR-2024-VAR-0112)",
+      "Multi-Jurisdictional Cross-Boundary Operation: Encompasses both physical cases across Gurugram, Varanasi"
+    ],
+    "description": "Localized Modus Operandi cluster #4 (physical) comprising 3 cases in Gurugram, Varanasi sharing verified execution patterns."
+  },
+  {
+    "cluster_id": 5,
+    "case_ids": [
+      "FIR-2024-LUC-0105",
+      "FIR-2024-LUC-0118",
+      "FIR-2024-LUC-0122"
+    ],
+    "confidence": 71.68,
+    "bridged_confidence": null,
+    "cyber_cluster_confidence": null,
+    "physical_cluster_confidence": null,
+    "cross_domain_link_confidence": null,
+    "lead_type": "single_domain",
+    "original_cluster_id": "PHYS_CL_05",
+    "domain": "physical",
+    "evidence": [
+      "Shared Operative / Controller: 'PER_063' identified across 2 cluster cases (FIR-2024-LUC-0105, FIR-2024-LUC-0118)"
+    ],
+    "description": "Localized Modus Operandi cluster #5 (physical) comprising 3 cases in Lucknow sharing verified execution patterns."
+  },
+  {
+    "cluster_id": 6,
+    "case_ids": [
+      "FIR-2024-GUR-0125",
+      "FIR-2024-GUR-0138",
+      "FIR-2024-GUR-0142"
+    ],
+    "confidence": 71.67,
+    "bridged_confidence": null,
+    "cyber_cluster_confidence": null,
+    "physical_cluster_confidence": null,
+    "cross_domain_link_confidence": null,
+    "lead_type": "single_domain",
+    "original_cluster_id": "PHYS_CL_06",
+    "domain": "physical",
+    "evidence": [
+      "Shared Operative / Controller: 'PER_040' identified across 2 cluster cases (FIR-2024-GUR-0125, FIR-2024-GUR-0142)"
+    ],
+    "description": "Localized Modus Operandi cluster #6 (physical) comprising 3 cases in Gurugram sharing verified execution patterns."
+  },
+  {
+    "cluster_id": 8,
+    "case_ids": [
+      "CYBER-2024-GUR-0502",
+      "CYBER-2024-GUR-0507",
+      "CYBER-2024-GUR-0513",
+      "CYBER-2024-LUC-0504",
+      "CYBER-2024-LUC-0515"
+    ],
+    "confidence": 67.31,
+    "bridged_confidence": null,
+    "cyber_cluster_confidence": null,
+    "physical_cluster_confidence": null,
+    "cross_domain_link_confidence": null,
+    "lead_type": "single_domain",
+    "original_cluster_id": "CYB_CL_03",
+    "domain": "cyber",
+    "evidence": [
+      "Shared Telecom Infrastructure: Phone '+919890267122' active across 2 cluster cases (CYBER-2024-GUR-0502, CYBER-2024-GUR-0507)",
+      "Shared Financial Instrument: UPI VPA 'vbuch620@icici' appears in 2 of 5 cluster cases (CYBER-2024-GUR-0507, CYBER-2024-LUC-0515)",
+      "Multi-Jurisdictional Cross-Boundary Operation: Encompasses both cyber cases across Gurugram, Lucknow"
+    ],
+    "description": "Localized Modus Operandi cluster #8 (cyber) comprising 5 cases in Gurugram, Lucknow sharing verified execution patterns."
+  },
+  {
+    "cluster_id": 3,
+    "case_ids": [
+      "FIR-2024-GUR-0113",
+      "FIR-2024-VAR-0108",
+      "FIR-2024-VAR-0119",
+      "FIR-2024-VAR-0144"
+    ],
+    "confidence": 62.22,
+    "bridged_confidence": null,
+    "cyber_cluster_confidence": null,
+    "physical_cluster_confidence": null,
+    "cross_domain_link_confidence": null,
+    "lead_type": "single_domain",
+    "original_cluster_id": "PHYS_CL_03",
+    "domain": "physical",
+    "evidence": [
+      "Shared Getaway Vehicle: Registration 'UP65EF1341' recorded in 2 cluster cases (FIR-2024-GUR-0113, FIR-2024-VAR-0108)",
+      "Multi-Jurisdictional Cross-Boundary Operation: Encompasses both physical cases across Gurugram, Varanasi"
+    ],
+    "description": "Localized Modus Operandi cluster #3 (physical) comprising 4 cases in Gurugram, Varanasi sharing verified execution patterns."
+  },
+  {
+    "cluster_id": 7,
+    "case_ids": [
+      "CYBER-2024-GUR-0506",
+      "CYBER-2024-GUR-0508",
+      "CYBER-2024-GUR-0514",
+      "CYBER-2024-GUR-0522",
+      "CYBER-2024-GUR-0523",
+      "CYBER-2024-GUR-0529",
+      "CYBER-2024-GUR-0533"
+    ],
+    "confidence": 61.7,
+    "bridged_confidence": null,
+    "cyber_cluster_confidence": null,
+    "physical_cluster_confidence": null,
+    "cross_domain_link_confidence": null,
+    "lead_type": "single_domain",
+    "original_cluster_id": "CYB_CL_02",
+    "domain": "cyber",
+    "evidence": [
+      "Shared Financial Instrument: UPI VPA 'dugaraar955@axisbank' appears in 2 of 7 cluster cases (CYBER-2024-GUR-0508, CYBER-2024-GUR-0522)"
+    ],
+    "description": "Localized Modus Operandi cluster #7 (cyber) comprising 7 cases in Gurugram sharing verified execution patterns."
+  }
+]
