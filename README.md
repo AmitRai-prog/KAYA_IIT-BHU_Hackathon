@@ -209,7 +209,7 @@ For a live demo URL:
 - **Long term:** pilot with a state cybercrime cell or police intelligence wing, cross-jurisdiction data sharing, predictive resourcing
 ---
 
-## 🚀 Quick Start Guide
+##  Quick Start Guide
 
 ### Option A: 1-Click Launchers (Easiest on Windows)
 
